@@ -5,7 +5,8 @@ Para cada modelo calcula o ganho (índice de habilidade) no RMSE e no MAE, o int
 de 95% por bootstrap em blocos móveis de 1, 6 e 12 horas (10 000 reamostragens, semente fixa) e o
 teste de Diebold-Mariano com a correção de Harvey, Leybourne e Newbold para 1 passo à frente
 (erro quadrático e erro absoluto; estatística t com n-1 graus de liberdade).
-Uso: python incerteza_ganho.py ENTRADA.csv SAIDA.json [PREFIXO_DA_JANELA]
+Uso: python incerteza_ganho.py ENTRADA.csv SAIDA.json [PREFIXO_DA_JANELA] [MODELOS]
+  MODELOS: colunas de previsão separadas por vírgula (padrão: ridge,gboost,mlp).
   PREFIXO_DA_JANELA: filtra a coluna janela (ex.: teste_final, validacao); sem ele usa todas as linhas.
 Linhas de janelas diferentes são concatenadas em ordem cronológica; os blocos podem atravessar o limite
 entre janelas e as lacunas de horas, o que é uma simplificação.
@@ -41,7 +42,7 @@ def diebold_mariano(d, h=1):
     return float(s), float(2 * stats.t.sf(abs(s), n - 1)), float(stats.t.sf(s, n - 1))
 
 
-def analisar(arq, saida, janela=None):
+def analisar(arq, saida, janela=None, modelos=None):
     df = pd.read_csv(arq)
     if janela:
         df = df[df.janela.str.startswith(janela)]
@@ -49,7 +50,7 @@ def analisar(arq, saida, janela=None):
     obs, base, n = df.observado.values, df.persistencia.values, len(df)
     rng = np.random.default_rng(SEED)
     res = {"arquivo": arq, "janela": janela or "todas", "n": n, "semente": SEED, "reamostragens": B, "modelos": {}}
-    for m in MODELOS:
+    for m in (modelos or MODELOS):
         mod, r = df[m].values, {}
         for perda in ("rmse", "mae"):
             r[perda] = {"ganho": float(ganho(obs, base, mod, perda))}
@@ -73,7 +74,8 @@ def analisar(arq, saida, janela=None):
 
 
 if __name__ == "__main__":
-    r = analisar(sys.argv[1], sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else None)
+    r = analisar(sys.argv[1], sys.argv[2], (sys.argv[3] if len(sys.argv) > 3 else "") or None,
+                 sys.argv[4].split(",") if len(sys.argv) > 4 else None)
     print(f"janela={r['janela']} n={r['n']}")
     for m, v in r["modelos"].items():
         ics = " ".join(f"b{L}=[{v['rmse'][f'bloco_{L}h']['ic95'][0]:+.3f},{v['rmse'][f'bloco_{L}h']['ic95'][1]:+.3f}]" for L in BLOCOS)
