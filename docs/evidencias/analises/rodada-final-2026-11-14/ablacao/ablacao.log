@@ -1,0 +1,25 @@
+completo reproduz o RMSE do relatório (validação e teste): OK
+
+janela=teste_final n=80  RMSE da persistência = 5.639
+  so_nivel    ganho +0.0265  IC6h [+0.007, +0.065]  vs completo: p=0.151
+  lags_pm25   ganho +0.0834  IC6h [+0.020, +0.140]  vs completo: p=0.811
+  lags_hora   ganho +0.0819  IC6h [-0.012, +0.148]  vs completo: p=0.324
+  lags_meteo  ganho +0.0801  IC6h [+0.006, +0.145]  vs completo: p=0.899
+  completo    ganho +0.0779  IC6h [-0.018, +0.149]
+  sem_lags    ganho +0.0223  IC6h [-0.030, +0.073]  vs completo: p=0.040
+
+janela=validacao n=240  RMSE da persistência = 8.532
+  so_nivel    ganho +0.0319  IC6h [-0.014, +0.077]  vs completo: p=0.212
+  lags_pm25   ganho +0.0600  IC6h [-0.006, +0.115]  vs completo: p=0.640
+  lags_hora   ganho +0.0566  IC6h [-0.020, +0.124]  vs completo: p=0.597
+  lags_meteo  ganho +0.0604  IC6h [-0.008, +0.119]  vs completo: p=0.590
+  completo    ganho +0.0545  IC6h [-0.025, +0.126]
+  sem_lags    ganho +0.0241  IC6h [-0.038, +0.087]  vs completo: p=0.037
+
+janela=todas n=320  RMSE da persistência = 7.909
+  so_nivel    ganho +0.0312  IC6h [-0.008, +0.073]  vs completo: p=0.111
+  lags_pm25   ganho +0.0630  IC6h [+0.007, +0.112]  vs completo: p=0.606
+  lags_hora   ganho +0.0598  IC6h [-0.006, +0.120]  vs completo: p=0.506
+  lags_meteo  ganho +0.0629  IC6h [+0.004, +0.113]  vs completo: p=0.580
+  completo    ganho +0.0574  IC6h [-0.013, +0.120]
+  sem_lags    ganho +0.0239  IC6h [-0.033, +0.079]  vs completo: p=0.011
