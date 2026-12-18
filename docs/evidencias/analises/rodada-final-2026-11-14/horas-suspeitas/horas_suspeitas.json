@@ -1,0 +1,401 @@
+{
+  "A": {
+    "horas": 884,
+    "suspeitas": 82,
+    "validas": 778,
+    "episodios": 20,
+    "duracoes_h": [
+      14,
+      14,
+      13,
+      9,
+      4,
+      4,
+      3,
+      3,
+      3,
+      3,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "suspeitas_por_hora_do_dia_utc": {
+      "0": 1,
+      "1": 2,
+      "2": 1,
+      "3": 2,
+      "4": 5,
+      "5": 4,
+      "6": 5,
+      "7": 4,
+      "8": 7,
+      "9": 6,
+      "10": 6,
+      "11": 6,
+      "12": 5,
+      "13": 3,
+      "14": 3,
+      "15": 3,
+      "16": 3,
+      "17": 3,
+      "18": 1,
+      "19": 2,
+      "20": 3,
+      "21": 3,
+      "22": 2,
+      "23": 2
+    },
+    "umidade_media_suspeitas_validas": [
+      66.8574858757062,
+      65.0482170930061
+    ],
+    "temperatura_media_suspeitas_validas": [
+      20.676952252997108,
+      22.769070874978404
+    ],
+    "reinicios": 40,
+    "episodios_iniciados_na_hora_de_reinicio_ou_seguinte": 4,
+    "fracao_de_todas_as_horas_nessa_condicao": 0.07352941176470588,
+    "horas_suspeitas_na_hora_de_reinicio_ou_seguinte": 5,
+    "leituras_por_tipo_de_hora": [
+      {
+        "suspeita": false,
+        "leituras": 46935,
+        "pm25_zero": 0.0012,
+        "tres_canais_zero": 0.0007,
+        "cf1_zero": 0.0012
+      },
+      {
+        "suspeita": true,
+        "leituras": 4918,
+        "pm25_zero": 0.573,
+        "tres_canais_zero": 0.5063,
+        "cf1_zero": 0.573
+      }
+    ],
+    "leituras_por_faixa_da_media_horaria": [
+      {
+        "faixa": "[0.0, 0.5)",
+        "horas": 47,
+        "leituras": 2820,
+        "pm25_zero": 0.8074,
+        "horas_suspeitas": 47
+      },
+      {
+        "faixa": "[0.5, 1.0)",
+        "horas": 18,
+        "leituras": 1079,
+        "pm25_zero": 0.3281,
+        "horas_suspeitas": 18
+      },
+      {
+        "faixa": "[1.0, 2.0)",
+        "horas": 22,
+        "leituras": 1319,
+        "pm25_zero": 0.1168,
+        "horas_suspeitas": 12
+      },
+      {
+        "faixa": "[2.0, 3.0)",
+        "horas": 28,
+        "leituras": 1679,
+        "pm25_zero": 0.0232,
+        "horas_suspeitas": 2
+      },
+      {
+        "faixa": "[3.0, 5.0)",
+        "horas": 63,
+        "leituras": 3777,
+        "pm25_zero": 0.0087,
+        "horas_suspeitas": 1
+      },
+      {
+        "faixa": "[5.0, 10.0)",
+        "horas": 154,
+        "leituras": 9233,
+        "pm25_zero": 0.0018,
+        "horas_suspeitas": 2
+      },
+      {
+        "faixa": "[10.0, 20.0)",
+        "horas": 165,
+        "leituras": 9892,
+        "pm25_zero": 0.0001,
+        "horas_suspeitas": 0
+      },
+      {
+        "faixa": "[20.0, 1000000000.0)",
+        "horas": 363,
+        "leituras": 21737,
+        "pm25_zero": 0.0,
+        "horas_suspeitas": 0
+      }
+    ],
+    "menor_media_horaria_fora_das_suspeitas": 1.1433333333333333
+  },
+  "B": {
+    "pares_validos": 761,
+    "pares_suspeitos": 82,
+    "cetesb_media_validas": 12.638633377135347,
+    "cetesb_media_suspeitas": 7.487804878048781,
+    "cetesb_mediana_suspeitas": 6.0,
+    "cetesb_max_suspeitas": 27.0,
+    "cetesb_ge10_suspeitas": [
+      27,
+      82
+    ],
+    "cetesb_ge10_validas": [
+      480,
+      761
+    ],
+    "mann_whitney_p_cetesb_suspeitas_vs_validas": 3.290876007015818e-10,
+    "fisher_ge10_p": 1.9170501562693687e-07,
+    "reta_validas": {
+      "inclinacao": 0.8281674440583763,
+      "intercepto": 9.86704715195174,
+      "r": 0.43209596133301614,
+      "dp_residuo": 13.090199085611154
+    },
+    "no_media_suspeitas": 0.6706931238803913,
+    "no_esperado_pela_reta_nas_suspeitas": 16.068203379413237,
+    "residuo_medio_suspeitas": -15.397510255532845,
+    "residuo_medio_validas": 1.792696521234418e-15,
+    "suspeitas_com_residuo_abaixo_do_p5_das_validas": [
+      28,
+      82
+    ],
+    "suspeitas_com_residuo_abaixo_do_p1_das_validas": [
+      9,
+      82
+    ],
+    "teste_binomial_p5": 1.7471894147837905e-16
+  },
+  "C": {
+    "horas_suspeitas_no2": 32,
+    "horas_suspeitas_no1": 2,
+    "horas_suspeitas_no2_com_media_do_no1": 32,
+    "reta_no2_em_funcao_do_no1_horas_validas_dos_dois": {
+      "n": 241,
+      "inclinacao": 1.04257948680203,
+      "intercepto": -7.407915015969833,
+      "r": 0.988022535551287
+    },
+    "no1_media_nas_suspeitas_do_no2": 3.3054696327683617,
+    "no2_media_nas_suas_suspeitas": 0.4565104166666667,
+    "no2_esperado_pela_reta_com_piso_em_zero": 0.0,
+    "percentil_medio_do_no1_nessas_horas_entre_as_suas_horas_validas": 0.054381672597864764,
+    "no1_nessas_horas_abaixo_do_p10_das_suas_horas_validas": 28
+  },
+  "D": [
+    {
+      "regra": "atual (leituras < 0,5 em 25% ou média < 1,0)",
+      "horas_suspeitas": 82,
+      "horas_validas": 778,
+      "media_pm25": 20.67843377681579,
+      "horas_acima_de_15": 439,
+      "dias_24h_validos": 21,
+      "dias_acima_de_15": 17,
+      "pares_cetesb": 761,
+      "agreement": {
+        "n": 761.0,
+        "media_no": 20.33,
+        "media_cetesb": 12.64,
+        "vies": 7.7,
+        "mae": 11.31,
+        "rmse": 15.23,
+        "pearson_r": 0.432,
+        "r2": 0.187,
+        "inclinacao": 0.828,
+        "intercepto": 9.87
+      },
+      "linhas_do_dataset": 574,
+      "horas_de_teste": 80,
+      "ridge_ih": {
+        "validacao": 0.05447520781672166,
+        "teste": 0.07785566471187122,
+        "rmse_persistencia_teste": 5.638691721837924
+      }
+    },
+    {
+      "regra": "mais restritiva (< 0,25 em 50% ou média < 0,5)",
+      "horas_suspeitas": 54,
+      "horas_validas": 806,
+      "media_pm25": 20.0168692901417,
+      "horas_acima_de_15": 439,
+      "dias_24h_validos": 22,
+      "dias_acima_de_15": 17,
+      "pares_cetesb": 789,
+      "agreement": {
+        "n": 789.0,
+        "media_no": 19.67,
+        "media_cetesb": 12.47,
+        "vies": 7.2,
+        "mae": 11.14,
+        "rmse": 15.04,
+        "pearson_r": 0.442,
+        "r2": 0.195,
+        "inclinacao": 0.856,
+        "intercepto": 9.0
+      },
+      "linhas_do_dataset": 609,
+      "horas_de_teste": 88,
+      "ridge_ih": {
+        "validacao": 0.04700196643844412,
+        "teste": 0.05940731004659927,
+        "rmse_persistencia_teste": 5.456981234839176
+      }
+    },
+    {
+      "regra": "mais ampla (< 1,0 em 25% ou média < 2,0)",
+      "horas_suspeitas": 96,
+      "horas_validas": 764,
+      "media_pm25": 21.020329160160582,
+      "horas_acima_de_15": 439,
+      "dias_24h_validos": 19,
+      "dias_acima_de_15": 16,
+      "pares_cetesb": 747,
+      "agreement": {
+        "n": 747.0,
+        "media_no": 20.68,
+        "media_cetesb": 12.71,
+        "vies": 7.96,
+        "mae": 11.39,
+        "rmse": 15.33,
+        "pearson_r": 0.429,
+        "r2": 0.184,
+        "inclinacao": 0.814,
+        "intercepto": 10.33
+      },
+      "linhas_do_dataset": 545,
+      "horas_de_teste": 74,
+      "ridge_ih": {
+        "validacao": 0.05926306101453127,
+        "teste": 0.07475795975723631,
+        "rmse_persistencia_teste": 5.8076676167187555
+      }
+    },
+    {
+      "regra": "ainda mais ampla (< 2,0 em 25% ou média < 3,0)",
+      "horas_suspeitas": 128,
+      "horas_validas": 732,
+      "media_pm25": 21.813397077209522,
+      "horas_acima_de_15": 439,
+      "dias_24h_validos": 16,
+      "dias_acima_de_15": 14,
+      "pares_cetesb": 715,
+      "agreement": {
+        "n": 715.0,
+        "media_no": 21.47,
+        "media_cetesb": 12.95,
+        "vies": 8.52,
+        "mae": 11.68,
+        "rmse": 15.62,
+        "pearson_r": 0.412,
+        "r2": 0.169,
+        "inclinacao": 0.768,
+        "intercepto": 11.53
+      },
+      "linhas_do_dataset": 476,
+      "horas_de_teste": 66,
+      "ridge_ih": {
+        "validacao": 0.051473534782982555,
+        "teste": 0.0898432540982459,
+        "rmse_persistencia_teste": 5.8989127779612796
+      }
+    },
+    {
+      "regra": "só pela média (média < 1,0)",
+      "horas_suspeitas": 65,
+      "horas_validas": 795,
+      "media_pm25": 20.283553399923214,
+      "horas_acima_de_15": 439,
+      "dias_24h_validos": 21,
+      "dias_acima_de_15": 17,
+      "pares_cetesb": 778,
+      "agreement": {
+        "n": 778.0,
+        "media_no": 19.94,
+        "media_cetesb": 12.54,
+        "vies": 7.4,
+        "mae": 11.2,
+        "rmse": 15.11,
+        "pearson_r": 0.437,
+        "r2": 0.191,
+        "inclinacao": 0.842,
+        "intercepto": 9.38
+      },
+      "linhas_do_dataset": 596,
+      "horas_de_teste": 81,
+      "ridge_ih": {
+        "validacao": 0.04856912410956227,
+        "teste": 0.06982721159321104,
+        "rmse_persistencia_teste": 5.628558370958587
+      }
+    },
+    {
+      "regra": "atual, só episódios de 3 h ou mais",
+      "horas_suspeitas": 70,
+      "horas_validas": 790,
+      "media_pm25": 20.382925957735786,
+      "horas_acima_de_15": 439,
+      "dias_24h_validos": 23,
+      "dias_acima_de_15": 17,
+      "pares_cetesb": 773,
+      "agreement": {
+        "n": 773.0,
+        "media_no": 20.04,
+        "media_cetesb": 12.59,
+        "vies": 7.45,
+        "mae": 11.26,
+        "rmse": 15.16,
+        "pearson_r": 0.433,
+        "r2": 0.187,
+        "inclinacao": 0.836,
+        "intercepto": 9.51
+      },
+      "linhas_do_dataset": 593,
+      "horas_de_teste": 85,
+      "ridge_ih": {
+        "validacao": 0.0478239364098485,
+        "teste": 0.06965423692991635,
+        "rmse_persistencia_teste": 5.523619109416847
+      }
+    },
+    {
+      "regra": "sem exclusão",
+      "horas_suspeitas": 0,
+      "horas_validas": 860,
+      "media_pm25": 18.770718970373114,
+      "horas_acima_de_15": 439,
+      "dias_24h_validos": 28,
+      "dias_acima_de_15": 18,
+      "pares_cetesb": 843,
+      "agreement": {
+        "n": 843.0,
+        "media_no": 18.42,
+        "media_cetesb": 12.14,
+        "vies": 6.28,
+        "mae": 10.89,
+        "rmse": 14.75,
+        "pearson_r": 0.456,
+        "r2": 0.208,
+        "inclinacao": 0.899,
+        "intercepto": 7.52
+      },
+      "linhas_do_dataset": 753,
+      "horas_de_teste": 115,
+      "ridge_ih": {
+        "validacao": 0.03517018449246756,
+        "teste": 0.04929574549016724,
+        "rmse_persistencia_teste": 5.044414296319036
+      }
+    }
+  ]
+}
