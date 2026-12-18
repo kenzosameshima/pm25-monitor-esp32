@@ -1,0 +1,38 @@
+Horas completas: 574 (no-01); dobras de validação: 2; teste final: 2026-11-08 a 2026-11-15
+
+Modelo             Etapa         Horas      MAE     RMSE    Skill
+Persistência       validação       240     5.43     8.53   +0.000
+Persistência       teste            80     4.39     5.64   +0.000
+Ridge              validação       240     5.45     8.07   +0.054
+Ridge              teste            80     3.86     5.20   +0.078
+Gradient boosting  validação       240     6.49     9.06   -0.062
+Gradient boosting  teste            80     4.60     6.15   -0.090
+MLP                validação       240     5.41     8.08   +0.053
+MLP                teste            80     3.93     5.24   +0.071
+
+MLP: 5 sementes (42 a 46), média ± desvio
+  validação   RMSE 8.133 ± 0.062   skill +0.047 ± 0.007
+  teste       RMSE 5.216 ± 0.077   skill +0.075 ± 0.014
+
+Trilha ajustada: hiperparâmetros escolhidos só na validação (o teste final não participou)
+  ridge: {"alpha": 1.0} (3 combinações na grade)
+  gboost: {"learning_rate": 0.05, "max_leaf_nodes": 31} (4 combinações na grade)
+  mlp: {"hidden": [32, 16], "lr": 0.01} (4 combinações na grade)
+Modelo             Etapa         Horas      MAE     RMSE    Skill
+Persistência       validação       240     5.43     8.53   +0.000
+Persistência       teste            80     4.39     5.64   +0.000
+Ridge              validação       240     5.48     8.06   +0.055
+Ridge              teste            80     3.87     5.21   +0.075
+Gradient boosting  validação       240     6.25     8.85   -0.037
+Gradient boosting  teste            80     4.59     6.04   -0.071
+MLP                validação       240     5.40     8.04   +0.058
+MLP                teste            80     3.93     5.23   +0.073
+
+MLP: 5 sementes (42 a 46), média ± desvio
+  validação   RMSE 8.185 ± 0.084   skill +0.041 ± 0.010
+  teste       RMSE 5.234 ± 0.094   skill +0.072 ± 0.017
+
+Previsões do teste final: ..\resultados\rodada-final-2026-11-14\no-01\previsao_teste.csv (80 linhas)
+Previsões da trilha ajustada: ..\resultados\rodada-final-2026-11-14\no-01\previsao_teste_ajustado.csv (80 linhas)
+
+Relatório: ..\resultados\rodada-final-2026-11-14\no-01\previsao.json

@@ -1,0 +1,38 @@
+Horas completas: 635 (no-01, no-02); dobras de validação: 2; teste final: 2026-11-08 a 2026-11-15
+
+Modelo             Etapa         Horas      MAE     RMSE    Skill
+Persistência       validação       255     5.58     8.63   +0.000
+Persistência       teste           114     4.77     6.31   +0.000
+Ridge              validação       255     5.59     8.16   +0.055
+Ridge              teste           114     4.34     5.91   +0.064
+Gradient boosting  validação       255     6.56     9.14   -0.059
+Gradient boosting  teste           114     4.85     6.48   -0.027
+MLP                validação       255     5.59     8.23   +0.046
+MLP                teste           114     4.37     5.95   +0.057
+
+MLP: 5 sementes (42 a 46), média ± desvio
+  validação   RMSE 8.326 ± 0.088   skill +0.036 ± 0.010
+  teste       RMSE 5.941 ± 0.046   skill +0.058 ± 0.007
+
+Trilha ajustada: hiperparâmetros escolhidos só na validação (o teste final não participou)
+  ridge: {"alpha": 1.0} (3 combinações na grade)
+  gboost: {"learning_rate": 0.05, "max_leaf_nodes": 31} (4 combinações na grade)
+  mlp: {"hidden": [32, 16], "lr": 0.01} (4 combinações na grade)
+Modelo             Etapa         Horas      MAE     RMSE    Skill
+Persistência       validação       255     5.58     8.63   +0.000
+Persistência       teste           114     4.77     6.31   +0.000
+Ridge              validação       255     5.62     8.16   +0.055
+Ridge              teste           114     4.33     5.90   +0.065
+Gradient boosting  validação       255     6.32     8.94   -0.035
+Gradient boosting  teste           114     4.92     6.55   -0.038
+MLP                validação       255     5.57     8.20   +0.050
+MLP                teste           114     4.40     5.97   +0.053
+
+MLP: 5 sementes (42 a 46), média ± desvio
+  validação   RMSE 8.357 ± 0.095   skill +0.032 ± 0.011
+  teste       RMSE 5.940 ± 0.076   skill +0.059 ± 0.012
+
+Previsões do teste final: ..\resultados\rodada-final-2026-11-14\dois_nos\previsao_teste.csv (114 linhas)
+Previsões da trilha ajustada: ..\resultados\rodada-final-2026-11-14\dois_nos\previsao_teste_ajustado.csv (114 linhas)
+
+Relatório: ..\resultados\rodada-final-2026-11-14\dois_nos\previsao.json

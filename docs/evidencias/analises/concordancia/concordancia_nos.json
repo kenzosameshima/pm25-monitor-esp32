@@ -1,0 +1,107 @@
+{
+  "nos": {
+    "a": "no-01",
+    "b": "no-02"
+  },
+  "periodo": {
+    "inicio_utc": "2026-11-11T17:18:00Z",
+    "fim_utc": "2026-11-24T03:00:00Z",
+    "fuso": "America/Sao_Paulo (UTC-3)",
+    "primeira_hora_utc": "2026-11-11T18:00:00Z",
+    "horas": 297
+  },
+  "regras": {
+    "min_leituras_por_hora": 45,
+    "limite_umidade_pct": 75.0,
+    "min_pares": 24,
+    "horas_suspeitas_incluidas": false,
+    "umidade_do_par": "média da umidade dos dois nós",
+    "vies": "média de no-01 - no-02"
+  },
+  "congelamento": {
+    "arquivo": "pm25-congelado-2026-11-11_2026-11-23.db",
+    "sha256": "aca6c296bfb38534894915d33887e4e18ce48f4a162ddb6ed870036dc8702dd6",
+    "medicoes": 92534,
+    "intervalo": {
+      "inicio": "2026-11-11",
+      "fim": "2026-11-23"
+    },
+    "extraido_em": "2026-11-24T03:10:02Z"
+  },
+  "banco": "pm25-congelado-2026-11-11_2026-11-23.db",
+  "banco_lido": {
+    "arquivo": "pm25-congelado-2026-11-11_2026-11-23.db",
+    "sha256": "aca6c296bfb38534894915d33887e4e18ce48f4a162ddb6ed870036dc8702dd6",
+    "tamanho_bytes": 28610560
+  },
+  "ambiente": {
+    "python": "3.10.11",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3"
+  },
+  "horas": {
+    "pareadas": 248,
+    "no-01": {
+      "estados": {
+        "válida": 288,
+        "sem leituras": 3,
+        "poucas leituras": 4,
+        "suspeita": 2
+      },
+      "usadas": 288,
+      "usadas_sem_par": 40
+    },
+    "no-02": {
+      "estados": {
+        "válida": 255,
+        "sem leituras": 8,
+        "poucas leituras": 2,
+        "suspeita": 32
+      },
+      "usadas": 255,
+      "usadas_sem_par": 7
+    }
+  },
+  "concordancia": {
+    "total": {
+      "n": 248,
+      "media_a": 22.43,
+      "media_b": 15.96,
+      "vies": 6.47,
+      "mae": 6.47,
+      "rmse": 6.72,
+      "pearson_r": 0.988,
+      "r2": 0.977,
+      "inclinacao": 0.938,
+      "intercepto": 7.46,
+      "bland_altman": {
+        "vies": 6.47,
+        "dp_diferencas": 1.819,
+        "limite_inferior": 2.9,
+        "limite_superior": 10.04
+      }
+    },
+    "umidade_alta": {
+      "n": 0
+    },
+    "umidade_baixa": {
+      "n": 248,
+      "media_a": 22.43,
+      "media_b": 15.96,
+      "vies": 6.47,
+      "mae": 6.47,
+      "rmse": 6.72,
+      "pearson_r": 0.988,
+      "r2": 0.977,
+      "inclinacao": 0.938,
+      "intercepto": 7.46,
+      "bland_altman": {
+        "vies": 6.47,
+        "dp_diferencas": 1.819,
+        "limite_inferior": 2.9,
+        "limite_superior": 10.04
+      }
+    },
+    "sem_umidade": 0
+  }
+}

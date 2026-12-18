@@ -1,0 +1,133 @@
+{
+  "nos": {
+    "a": "no-01",
+    "b": "no-02"
+  },
+  "periodo": {
+    "inicio_utc": "2026-11-11T17:18:00Z",
+    "fim_utc": "2026-11-24T03:00:00Z",
+    "fuso": "America/Sao_Paulo (UTC-3)",
+    "primeira_hora_utc": "2026-11-11T18:00:00Z",
+    "horas": 297
+  },
+  "regras": {
+    "min_leituras_por_hora": 45,
+    "limite_umidade_pct": 75.0,
+    "min_pares": 24,
+    "horas_suspeitas_incluidas": true,
+    "umidade_do_par": "média da umidade dos dois nós",
+    "vies": "média de no-01 - no-02"
+  },
+  "banco": "pm25-congelado-2026-11-11_2026-11-23.db",
+  "banco_lido": {
+    "arquivo": "pm25-congelado-2026-11-11_2026-11-23.db",
+    "sha256": "aca6c296bfb38534894915d33887e4e18ce48f4a162ddb6ed870036dc8702dd6",
+    "tamanho_bytes": 28610560
+  },
+  "ambiente": {
+    "python": "3.10.11",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3"
+  },
+  "horas": {
+    "pareadas": 280,
+    "no-01": {
+      "estados": {
+        "válida": 288,
+        "sem leituras": 3,
+        "poucas leituras": 4,
+        "suspeita": 2
+      },
+      "usadas": 290,
+      "usadas_sem_par": 10
+    },
+    "no-02": {
+      "estados": {
+        "válida": 255,
+        "sem leituras": 8,
+        "poucas leituras": 2,
+        "suspeita": 32
+      },
+      "usadas": 287,
+      "usadas_sem_par": 7
+    }
+  },
+  "concordancia": {
+    "total": {
+      "n": 280,
+      "media_a": 20.24,
+      "media_b": 14.18,
+      "vies": 6.06,
+      "mae": 6.06,
+      "rmse": 6.41,
+      "pearson_r": 0.985,
+      "r2": 0.969,
+      "inclinacao": 0.989,
+      "intercepto": 6.21,
+      "bland_altman": {
+        "vies": 6.06,
+        "dp_diferencas": 2.1,
+        "limite_inferior": 1.94,
+        "limite_superior": 10.17
+      }
+    },
+    "umidade_alta": {
+      "n": 0
+    },
+    "umidade_baixa": {
+      "n": 280,
+      "media_a": 20.24,
+      "media_b": 14.18,
+      "vies": 6.06,
+      "mae": 6.06,
+      "rmse": 6.41,
+      "pearson_r": 0.985,
+      "r2": 0.969,
+      "inclinacao": 0.989,
+      "intercepto": 6.21,
+      "bland_altman": {
+        "vies": 6.06,
+        "dp_diferencas": 2.1,
+        "limite_inferior": 1.94,
+        "limite_superior": 10.17
+      }
+    },
+    "suspeitas": {
+      "n": 32,
+      "media_a": 3.31,
+      "media_b": 0.46,
+      "vies": 2.85,
+      "mae": 2.85,
+      "rmse": 3.07,
+      "pearson_r": 0.881,
+      "r2": 0.775,
+      "inclinacao": 2.828,
+      "intercepto": 2.01,
+      "bland_altman": {
+        "vies": 2.85,
+        "dp_diferencas": 1.149,
+        "limite_inferior": 0.6,
+        "limite_superior": 5.1
+      }
+    },
+    "demais": {
+      "n": 248,
+      "media_a": 22.43,
+      "media_b": 15.96,
+      "vies": 6.47,
+      "mae": 6.47,
+      "rmse": 6.72,
+      "pearson_r": 0.988,
+      "r2": 0.977,
+      "inclinacao": 0.938,
+      "intercepto": 7.46,
+      "bland_altman": {
+        "vies": 6.47,
+        "dp_diferencas": 1.819,
+        "limite_inferior": 2.9,
+        "limite_superior": 10.04
+      }
+    },
+    "sem_umidade": 0
+  }
+}

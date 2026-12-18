@@ -1,0 +1,59 @@
+{
+  "periodo": {
+    "inicio": "2026-10-09",
+    "fim": "2026-11-14",
+    "fuso": "America/Sao_Paulo (UTC-3)"
+  },
+  "cetesb": {
+    "estacao": "Osasco",
+    "codigo_estacao": "120",
+    "arquivo": "09-10-2026_a_14-11-2026.csv",
+    "rotulo_hora": "fim da hora",
+    "horas_no_arquivo": 888,
+    "horas_vazias": 17
+  },
+  "regras": {
+    "min_leituras_por_hora": 45,
+    "limite_umidade_pct": 75.0,
+    "min_pares": 24,
+    "horas_suspeitas_incluidas": false
+  },
+  "nos": {
+    "no-01": {
+      "total": {
+        "n": 761,
+        "media_no": 20.33,
+        "media_cetesb": 12.64,
+        "vies": 7.7,
+        "mae": 11.31,
+        "rmse": 15.23,
+        "pearson_r": 0.432,
+        "r2": 0.187,
+        "inclinacao": 0.828,
+        "intercepto": 9.87
+      },
+      "umidade_alta": {
+        "n": 16,
+        "media_no": 37.74,
+        "media_cetesb": 16.31,
+        "vies": 21.43,
+        "mae": 26.18,
+        "rmse": 34.3,
+        "aviso": "menos de 24 pares: correlação e regressão não calculadas"
+      },
+      "umidade_baixa": {
+        "n": 745,
+        "media_no": 19.96,
+        "media_cetesb": 12.56,
+        "vies": 7.4,
+        "mae": 10.99,
+        "rmse": 14.55,
+        "pearson_r": 0.442,
+        "r2": 0.195,
+        "inclinacao": 0.812,
+        "intercepto": 9.76
+      },
+      "sem_umidade": 0
+    }
+  }
+}
