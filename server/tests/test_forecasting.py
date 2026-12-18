@@ -190,7 +190,7 @@ def test_load_all_ignora_arquivo_ruim_e_conta_o_erro(train_test, tmp_path):
     train, _ = train_test
     fc.save(fc.fit("ridge", train), "v0", str(tmp_path))
     (tmp_path / "estragado.joblib").write_bytes(b"isto nao e um modelo")
-    (tmp_path / "anotacoes.txt").write_text("fora do padrão de nome")
+    (tmp_path / "anotacoes.txt").write_text("fora do padrão de nome", encoding="utf-8")
     models, errors = fc.load_all(str(tmp_path))
     assert [(m.kind, m.version) for m in models] == [("ridge", "v0")]
     assert len(errors) == 1 and errors[0].startswith("estragado.joblib")
