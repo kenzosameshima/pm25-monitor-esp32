@@ -1,0 +1,315 @@
+{
+ "ambiente": {
+  "data_utc": "2026-12-18T21:04:45Z",
+  "so": "Windows-10-10.0.26300-SP0",
+  "cpu": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+  "nucleos": 16,
+  "python": "3.10.11",
+  "sqlite": "3.40.1",
+  "fastapi": "0.143.0",
+  "uvicorn": "0.54.0",
+  "commit": "85f86d6dacc07dcd6f1b947f1d1802fbe2e40f94",
+  "workers_uvicorn": 1,
+  "synchronous": "FULL",
+  "journal_mode": "WAL",
+  "script_sha256": "711fce4106028b3f525de2136699443c48e2bba56e2a4847901fe61108ab1b8c"
+ },
+ "parametros": {
+  "nos": "10,50,100",
+  "duracao": 20,
+  "intervalo": 1.0,
+  "saida": "..\\docs\\evidencias\\analises\\teste-carga\\repeticoes\\rodada-08"
+ },
+ "integridade_sqlite": "ok",
+ "chaves_duplicadas": 0,
+ "cenarios": [
+  {
+   "modo": "ritmo",
+   "nos": 10,
+   "duracao_s": 20.92,
+   "requisicoes": 210,
+   "http_201": 210,
+   "erros": {},
+   "detalhe_erros": {},
+   "leituras_enviadas": 210,
+   "inseridas": 210,
+   "duplicadas": 0,
+   "req_por_s": 10.0,
+   "leituras_por_s": 10.0,
+   "latencia": {
+    "n": 210,
+    "p50_ms": 6.7,
+    "p95_ms": 11.0,
+    "p99_ms": 34.8,
+    "max_ms": 36.0,
+    "media_ms": 7.9
+   },
+   "intervalo_s": 1.0,
+   "nos_equivalentes_tempo_real": 602,
+   "reenvio": {
+    "inseridas": 0,
+    "duplicadas": 210,
+    "erros": {}
+   },
+   "linhas_no_banco": 210,
+   "linhas_esperadas": 210,
+   "perda_ou_excesso": 0
+  },
+  {
+   "modo": "limite",
+   "nos": 10,
+   "duracao_s": 20.14,
+   "requisicoes": 4413,
+   "http_201": 4412,
+   "erros": {
+    "500": 1
+   },
+   "detalhe_erros": {
+    "Internal Server Error": 1
+   },
+   "leituras_enviadas": 4413,
+   "inseridas": 4412,
+   "duplicadas": 0,
+   "req_por_s": 219.1,
+   "leituras_por_s": 219.1,
+   "latencia": {
+    "n": 4413,
+    "p50_ms": 5.3,
+    "p95_ms": 63.0,
+    "p99_ms": 563.6,
+    "max_ms": 10914.1,
+    "media_ms": 45.4
+   },
+   "reenvio": {
+    "inseridas": 0,
+    "duplicadas": 500,
+    "erros": {}
+   },
+   "linhas_no_banco": 4622,
+   "linhas_esperadas": 4622,
+   "perda_ou_excesso": 0
+  },
+  {
+   "modo": "backlog",
+   "nos": 10,
+   "duracao_s": 0.21,
+   "requisicoes": 10,
+   "http_201": 10,
+   "erros": {},
+   "detalhe_erros": {},
+   "leituras_enviadas": 5000,
+   "inseridas": 5000,
+   "duplicadas": 0,
+   "req_por_s": 48.6,
+   "leituras_por_s": 24289.0,
+   "latencia": {
+    "n": 10,
+    "p50_ms": 92.1,
+    "p95_ms": 185.9,
+    "p99_ms": 185.9,
+    "max_ms": 185.9,
+    "media_ms": 108.2
+   },
+   "reenvio": {
+    "inseridas": 0,
+    "duplicadas": 500,
+    "erros": {}
+   },
+   "linhas_no_banco": 9622,
+   "linhas_esperadas": 9622,
+   "perda_ou_excesso": 0
+  },
+  {
+   "modo": "ritmo",
+   "nos": 50,
+   "duracao_s": 21.0,
+   "requisicoes": 1050,
+   "http_201": 1050,
+   "erros": {},
+   "detalhe_erros": {},
+   "leituras_enviadas": 1050,
+   "inseridas": 1050,
+   "duplicadas": 0,
+   "req_por_s": 50.0,
+   "leituras_por_s": 50.0,
+   "latencia": {
+    "n": 1050,
+    "p50_ms": 6.4,
+    "p95_ms": 17.2,
+    "p99_ms": 38.0,
+    "max_ms": 201.4,
+    "media_ms": 8.3
+   },
+   "intervalo_s": 1.0,
+   "nos_equivalentes_tempo_real": 3001,
+   "reenvio": {
+    "inseridas": 0,
+    "duplicadas": 1050,
+    "erros": {}
+   },
+   "linhas_no_banco": 10672,
+   "linhas_esperadas": 10672,
+   "perda_ou_excesso": 0
+  },
+  {
+   "modo": "limite",
+   "nos": 50,
+   "duracao_s": 21.01,
+   "requisicoes": 5566,
+   "http_201": 5557,
+   "erros": {
+    "500": 9
+   },
+   "detalhe_erros": {
+    "Internal Server Error": 9
+   },
+   "leituras_enviadas": 5566,
+   "inseridas": 5557,
+   "duplicadas": 0,
+   "req_por_s": 264.9,
+   "leituras_por_s": 264.9,
+   "latencia": {
+    "n": 5566,
+    "p50_ms": 36.9,
+    "p95_ms": 165.3,
+    "p99_ms": 5558.9,
+    "max_ms": 10930.1,
+    "media_ms": 181.7
+   },
+   "reenvio": {
+    "inseridas": 5,
+    "duplicadas": 2411,
+    "erros": {}
+   },
+   "linhas_no_banco": 16234,
+   "linhas_esperadas": 16229,
+   "perda_ou_excesso": 5
+  },
+  {
+   "modo": "backlog",
+   "nos": 50,
+   "duracao_s": 1.43,
+   "requisicoes": 50,
+   "http_201": 50,
+   "erros": {},
+   "detalhe_erros": {},
+   "leituras_enviadas": 25000,
+   "inseridas": 25000,
+   "duplicadas": 0,
+   "req_por_s": 35.1,
+   "leituras_por_s": 17526.2,
+   "latencia": {
+    "n": 50,
+    "p50_ms": 517.1,
+    "p95_ms": 1157.4,
+    "p99_ms": 1363.3,
+    "max_ms": 1363.3,
+    "media_ms": 553.3
+   },
+   "reenvio": {
+    "inseridas": 0,
+    "duplicadas": 2500,
+    "erros": {}
+   },
+   "linhas_no_banco": 41234,
+   "linhas_esperadas": 41229,
+   "perda_ou_excesso": 5
+  },
+  {
+   "modo": "ritmo",
+   "nos": 100,
+   "duracao_s": 21.0,
+   "requisicoes": 2094,
+   "http_201": 2094,
+   "erros": {},
+   "detalhe_erros": {},
+   "leituras_enviadas": 2094,
+   "inseridas": 2094,
+   "duplicadas": 0,
+   "req_por_s": 99.7,
+   "leituras_por_s": 99.7,
+   "latencia": {
+    "n": 2094,
+    "p50_ms": 8.9,
+    "p95_ms": 62.3,
+    "p99_ms": 1017.9,
+    "max_ms": 3175.3,
+    "media_ms": 44.2
+   },
+   "intervalo_s": 1.0,
+   "nos_equivalentes_tempo_real": 5984,
+   "reenvio": {
+    "inseridas": 0,
+    "duplicadas": 2094,
+    "erros": {}
+   },
+   "linhas_no_banco": 43328,
+   "linhas_esperadas": 43323,
+   "perda_ou_excesso": 5
+  },
+  {
+   "modo": "limite",
+   "nos": 100,
+   "duracao_s": 20.87,
+   "requisicoes": 5334,
+   "http_201": 5324,
+   "erros": {
+    "500": 10
+   },
+   "detalhe_erros": {
+    "Internal Server Error": 10
+   },
+   "leituras_enviadas": 5334,
+   "inseridas": 5324,
+   "duplicadas": 0,
+   "req_por_s": 255.6,
+   "leituras_por_s": 255.6,
+   "latencia": {
+    "n": 5334,
+    "p50_ms": 206.1,
+    "p95_ms": 870.9,
+    "p99_ms": 5835.0,
+    "max_ms": 11512.4,
+    "media_ms": 377.5
+   },
+   "reenvio": {
+    "inseridas": 10,
+    "duplicadas": 4377,
+    "erros": {}
+   },
+   "linhas_no_banco": 48662,
+   "linhas_esperadas": 48647,
+   "perda_ou_excesso": 15
+  },
+  {
+   "modo": "backlog",
+   "nos": 100,
+   "duracao_s": 2.07,
+   "requisicoes": 100,
+   "http_201": 100,
+   "erros": {},
+   "detalhe_erros": {},
+   "leituras_enviadas": 50000,
+   "inseridas": 50000,
+   "duplicadas": 0,
+   "req_por_s": 48.4,
+   "leituras_por_s": 24199.8,
+   "latencia": {
+    "n": 100,
+    "p50_ms": 690.3,
+    "p95_ms": 1614.6,
+    "p99_ms": 1823.4,
+    "max_ms": 1999.8,
+    "media_ms": 849.0
+   },
+   "reenvio": {
+    "inseridas": 0,
+    "duplicadas": 5000,
+    "erros": {}
+   },
+   "linhas_no_banco": 98662,
+   "linhas_esperadas": 98647,
+   "perda_ou_excesso": 15
+  }
+ ]
+}

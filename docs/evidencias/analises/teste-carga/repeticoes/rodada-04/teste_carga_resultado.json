@@ -1,0 +1,320 @@
+{
+ "ambiente": {
+  "data_utc": "2026-12-18T20:55:42Z",
+  "so": "Windows-10-10.0.26300-SP0",
+  "cpu": "AMD64 Family 26 Model 68 Stepping 0, AuthenticAMD",
+  "nucleos": 16,
+  "python": "3.10.11",
+  "sqlite": "3.40.1",
+  "fastapi": "0.143.0",
+  "uvicorn": "0.54.0",
+  "commit": "85f86d6dacc07dcd6f1b947f1d1802fbe2e40f94",
+  "workers_uvicorn": 1,
+  "synchronous": "FULL",
+  "journal_mode": "WAL",
+  "script_sha256": "711fce4106028b3f525de2136699443c48e2bba56e2a4847901fe61108ab1b8c"
+ },
+ "parametros": {
+  "nos": "10,50,100",
+  "duracao": 20,
+  "intervalo": 1.0,
+  "saida": "..\\docs\\evidencias\\analises\\teste-carga\\repeticoes\\rodada-04"
+ },
+ "integridade_sqlite": "ok",
+ "chaves_duplicadas": 0,
+ "cenarios": [
+  {
+   "modo": "ritmo",
+   "nos": 10,
+   "duracao_s": 20.95,
+   "requisicoes": 210,
+   "http_201": 210,
+   "erros": {},
+   "detalhe_erros": {},
+   "leituras_enviadas": 210,
+   "inseridas": 210,
+   "duplicadas": 0,
+   "req_por_s": 10.0,
+   "leituras_por_s": 10.0,
+   "latencia": {
+    "n": 210,
+    "p50_ms": 6.8,
+    "p95_ms": 10.3,
+    "p99_ms": 23.3,
+    "max_ms": 39.3,
+    "media_ms": 7.7
+   },
+   "intervalo_s": 1.0,
+   "nos_equivalentes_tempo_real": 601,
+   "reenvio": {
+    "inseridas": 0,
+    "duplicadas": 210,
+    "erros": {}
+   },
+   "linhas_no_banco": 210,
+   "linhas_esperadas": 210,
+   "perda_ou_excesso": 0
+  },
+  {
+   "modo": "limite",
+   "nos": 10,
+   "duracao_s": 20.35,
+   "requisicoes": 4352,
+   "http_201": 4349,
+   "erros": {
+    "500": 3
+   },
+   "detalhe_erros": {
+    "Internal Server Error": 3
+   },
+   "leituras_enviadas": 4352,
+   "inseridas": 4349,
+   "duplicadas": 0,
+   "req_por_s": 213.8,
+   "leituras_por_s": 213.8,
+   "latencia": {
+    "n": 4352,
+    "p50_ms": 5.3,
+    "p95_ms": 53.2,
+    "p99_ms": 328.8,
+    "max_ms": 10913.3,
+    "media_ms": 46.2
+   },
+   "reenvio": {
+    "inseridas": 1,
+    "duplicadas": 462,
+    "erros": {}
+   },
+   "linhas_no_banco": 4560,
+   "linhas_esperadas": 4559,
+   "perda_ou_excesso": 1
+  },
+  {
+   "modo": "backlog",
+   "nos": 10,
+   "duracao_s": 0.26,
+   "requisicoes": 10,
+   "http_201": 10,
+   "erros": {},
+   "detalhe_erros": {},
+   "leituras_enviadas": 5000,
+   "inseridas": 5000,
+   "duplicadas": 0,
+   "req_por_s": 37.8,
+   "leituras_por_s": 18918.8,
+   "latencia": {
+    "n": 10,
+    "p50_ms": 104.6,
+    "p95_ms": 252.8,
+    "p99_ms": 252.8,
+    "max_ms": 252.8,
+    "media_ms": 129.8
+   },
+   "reenvio": {
+    "inseridas": 0,
+    "duplicadas": 500,
+    "erros": {}
+   },
+   "linhas_no_banco": 9560,
+   "linhas_esperadas": 9559,
+   "perda_ou_excesso": 1
+  },
+  {
+   "modo": "ritmo",
+   "nos": 50,
+   "duracao_s": 20.99,
+   "requisicoes": 1048,
+   "http_201": 1048,
+   "erros": {},
+   "detalhe_erros": {},
+   "leituras_enviadas": 1048,
+   "inseridas": 1048,
+   "duplicadas": 0,
+   "req_por_s": 49.9,
+   "leituras_por_s": 49.9,
+   "latencia": {
+    "n": 1048,
+    "p50_ms": 6.6,
+    "p95_ms": 20.2,
+    "p99_ms": 32.6,
+    "max_ms": 79.6,
+    "media_ms": 8.7
+   },
+   "intervalo_s": 1.0,
+   "nos_equivalentes_tempo_real": 2995,
+   "reenvio": {
+    "inseridas": 0,
+    "duplicadas": 1048,
+    "erros": {}
+   },
+   "linhas_no_banco": 10608,
+   "linhas_esperadas": 10607,
+   "perda_ou_excesso": 1
+  },
+  {
+   "modo": "limite",
+   "nos": 50,
+   "duracao_s": 20.79,
+   "requisicoes": 4625,
+   "http_201": 4607,
+   "erros": {
+    "500": 11,
+    "ReadError": 7
+   },
+   "detalhe_erros": {
+    "Internal Server Error": 11,
+    "[WinError 10054] An existing connection was forcibly closed by the remote host": 6,
+    "[WinError 10053] An established connection was aborted by the software in your host machine": 1
+   },
+   "leituras_enviadas": 4625,
+   "inseridas": 4607,
+   "duplicadas": 0,
+   "req_por_s": 222.5,
+   "leituras_por_s": 222.5,
+   "latencia": {
+    "n": 4625,
+    "p50_ms": 38.8,
+    "p95_ms": 350.7,
+    "p99_ms": 6061.9,
+    "max_ms": 10956.3,
+    "media_ms": 218.9
+   },
+   "reenvio": {
+    "inseridas": 10,
+    "duplicadas": 2170,
+    "erros": {}
+   },
+   "linhas_no_banco": 15225,
+   "linhas_esperadas": 15214,
+   "perda_ou_excesso": 11
+  },
+  {
+   "modo": "backlog",
+   "nos": 50,
+   "duracao_s": 1.04,
+   "requisicoes": 50,
+   "http_201": 50,
+   "erros": {},
+   "detalhe_erros": {},
+   "leituras_enviadas": 25000,
+   "inseridas": 25000,
+   "duplicadas": 0,
+   "req_por_s": 48.1,
+   "leituras_por_s": 24025.2,
+   "latencia": {
+    "n": 50,
+    "p50_ms": 525.3,
+    "p95_ms": 892.9,
+    "p99_ms": 910.7,
+    "max_ms": 910.7,
+    "media_ms": 504.3
+   },
+   "reenvio": {
+    "inseridas": 0,
+    "duplicadas": 2500,
+    "erros": {}
+   },
+   "linhas_no_banco": 40225,
+   "linhas_esperadas": 40214,
+   "perda_ou_excesso": 11
+  },
+  {
+   "modo": "ritmo",
+   "nos": 100,
+   "duracao_s": 21.32,
+   "requisicoes": 2094,
+   "http_201": 2094,
+   "erros": {},
+   "detalhe_erros": {},
+   "leituras_enviadas": 2094,
+   "inseridas": 2094,
+   "duplicadas": 0,
+   "req_por_s": 98.2,
+   "leituras_por_s": 98.2,
+   "latencia": {
+    "n": 2094,
+    "p50_ms": 9.4,
+    "p95_ms": 41.9,
+    "p99_ms": 202.3,
+    "max_ms": 1005.1,
+    "media_ms": 19.2
+   },
+   "intervalo_s": 1.0,
+   "nos_equivalentes_tempo_real": 5893,
+   "reenvio": {
+    "inseridas": 0,
+    "duplicadas": 2094,
+    "erros": {}
+   },
+   "linhas_no_banco": 42319,
+   "linhas_esperadas": 42308,
+   "perda_ou_excesso": 11
+  },
+  {
+   "modo": "limite",
+   "nos": 100,
+   "duracao_s": 20.87,
+   "requisicoes": 6039,
+   "http_201": 6026,
+   "erros": {
+    "500": 11,
+    "ReadError": 2
+   },
+   "detalhe_erros": {
+    "Internal Server Error": 11,
+    "[WinError 10053] An established connection was aborted by the software in your host machine": 2
+   },
+   "leituras_enviadas": 6039,
+   "inseridas": 6026,
+   "duplicadas": 0,
+   "req_por_s": 289.4,
+   "leituras_por_s": 289.4,
+   "latencia": {
+    "n": 6039,
+    "p50_ms": 207.4,
+    "p95_ms": 280.1,
+    "p99_ms": 4995.0,
+    "max_ms": 11067.2,
+    "media_ms": 333.0
+   },
+   "reenvio": {
+    "inseridas": 13,
+    "duplicadas": 4491,
+    "erros": {}
+   },
+   "linhas_no_banco": 48358,
+   "linhas_esperadas": 48334,
+   "perda_ou_excesso": 24
+  },
+  {
+   "modo": "backlog",
+   "nos": 100,
+   "duracao_s": 1.98,
+   "requisicoes": 100,
+   "http_201": 100,
+   "erros": {},
+   "detalhe_erros": {},
+   "leituras_enviadas": 50000,
+   "inseridas": 50000,
+   "duplicadas": 0,
+   "req_por_s": 50.6,
+   "leituras_por_s": 25316.2,
+   "latencia": {
+    "n": 100,
+    "p50_ms": 658.9,
+    "p95_ms": 1486.5,
+    "p99_ms": 1708.1,
+    "max_ms": 1900.8,
+    "media_ms": 820.6
+   },
+   "reenvio": {
+    "inseridas": 0,
+    "duplicadas": 5000,
+    "erros": {}
+   },
+   "linhas_no_banco": 98358,
+   "linhas_esperadas": 98334,
+   "perda_ou_excesso": 24
+  }
+ ]
+}

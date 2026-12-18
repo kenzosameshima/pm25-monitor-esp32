@@ -1,0 +1,11 @@
+{"modo": "ritmo", "nos": 10, "req_por_s": 10.0, "http_201": 210, "erros": {}, "latencia": {"n": 210, "p50_ms": 7.0, "p95_ms": 11.8, "p99_ms": 27.5, "max_ms": 35.6, "media_ms": 8.0}, "perda_ou_excesso": 0}
+{"modo": "limite", "nos": 10, "req_por_s": 217.1, "http_201": 4386, "erros": {"500": 1}, "latencia": {"n": 4387, "p50_ms": 5.3, "p95_ms": 61.8, "p99_ms": 760.9, "max_ms": 10895.1, "media_ms": 45.7}, "perda_ou_excesso": 0}
+{"modo": "backlog", "nos": 10, "req_por_s": 53.3, "http_201": 10, "erros": {}, "latencia": {"n": 10, "p50_ms": 56.8, "p95_ms": 146.3, "p99_ms": 146.3, "max_ms": 146.3, "media_ms": 76.3}, "perda_ou_excesso": 0}
+{"modo": "ritmo", "nos": 50, "req_por_s": 50.1, "http_201": 1050, "erros": {}, "latencia": {"n": 1050, "p50_ms": 8.1, "p95_ms": 22.2, "p99_ms": 36.0, "max_ms": 109.3, "media_ms": 12.1}, "perda_ou_excesso": 0}
+{"modo": "limite", "nos": 50, "req_por_s": 283.5, "http_201": 5933, "erros": {"500": 9}, "latencia": {"n": 5942, "p50_ms": 38.4, "p95_ms": 116.6, "p99_ms": 5006.3, "max_ms": 10920.9, "media_ms": 170.4}, "perda_ou_excesso": 4}
+{"modo": "backlog", "nos": 50, "req_por_s": 37.2, "http_201": 50, "erros": {}, "latencia": {"n": 50, "p50_ms": 490.7, "p95_ms": 1110.2, "p99_ms": 1328.2, "max_ms": 1328.2, "media_ms": 517.4}, "perda_ou_excesso": 4}
+{"modo": "ritmo", "nos": 100, "req_por_s": 99.8, "http_201": 2096, "erros": {}, "latencia": {"n": 2096, "p50_ms": 8.4, "p95_ms": 32.4, "p99_ms": 48.3, "max_ms": 93.8, "media_ms": 13.2}, "perda_ou_excesso": 4}
+{"modo": "limite", "nos": 100, "req_por_s": 273.8, "http_201": 5872, "erros": {"500": 11, "ReadError": 4}, "latencia": {"n": 5887, "p50_ms": 211.4, "p95_ms": 331.8, "p99_ms": 4740.4, "max_ms": 11021.5, "media_ms": 342.7}, "perda_ou_excesso": 19}
+{"modo": "backlog", "nos": 100, "req_por_s": 53.0, "http_201": 100, "erros": {}, "latencia": {"n": 100, "p50_ms": 685.3, "p95_ms": 1507.5, "p99_ms": 1762.9, "max_ms": 1802.5, "media_ms": 828.0}, "perda_ou_excesso": 19}
+integridade: ok | chaves duplicadas: 0
+gravado em ..\docs\evidencias\analises\teste-carga\repeticoes\rodada-03\teste_carga_resultado.json

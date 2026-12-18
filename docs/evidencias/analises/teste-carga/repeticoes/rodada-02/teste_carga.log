@@ -1,0 +1,11 @@
+{"modo": "ritmo", "nos": 10, "req_por_s": 10.0, "http_201": 210, "erros": {}, "latencia": {"n": 210, "p50_ms": 6.7, "p95_ms": 10.7, "p99_ms": 14.9, "max_ms": 20.5, "media_ms": 7.4}, "perda_ou_excesso": 0}
+{"modo": "limite", "nos": 10, "req_por_s": 213.4, "http_201": 4318, "erros": {}, "latencia": {"n": 4318, "p50_ms": 5.3, "p95_ms": 51.3, "p99_ms": 750.5, "max_ms": 8016.1, "media_ms": 46.4}, "perda_ou_excesso": 0}
+{"modo": "backlog", "nos": 10, "req_por_s": 42.8, "http_201": 10, "erros": {}, "latencia": {"n": 10, "p50_ms": 106.6, "p95_ms": 212.8, "p99_ms": 212.8, "max_ms": 212.8, "media_ms": 124.8}, "perda_ou_excesso": 0}
+{"modo": "ritmo", "nos": 50, "req_por_s": 49.9, "http_201": 1048, "erros": {}, "latencia": {"n": 1048, "p50_ms": 6.4, "p95_ms": 10.9, "p99_ms": 21.5, "max_ms": 55.0, "media_ms": 7.5}, "perda_ou_excesso": 0}
+{"modo": "limite", "nos": 50, "req_por_s": 266.0, "http_201": 5674, "erros": {"500": 5}, "latencia": {"n": 5679, "p50_ms": 38.3, "p95_ms": 159.9, "p99_ms": 5540.0, "max_ms": 10914.1, "media_ms": 180.3}, "perda_ou_excesso": 4}
+{"modo": "backlog", "nos": 50, "req_por_s": 15.7, "http_201": 50, "erros": {}, "latencia": {"n": 50, "p50_ms": 1700.5, "p95_ms": 2878.1, "p99_ms": 3013.0, "max_ms": 3013.0, "media_ms": 1519.5}, "perda_ou_excesso": 4}
+{"modo": "ritmo", "nos": 100, "req_por_s": 99.8, "http_201": 2095, "erros": {}, "latencia": {"n": 2095, "p50_ms": 8.6, "p95_ms": 32.2, "p99_ms": 48.9, "max_ms": 250.1, "media_ms": 13.5}, "perda_ou_excesso": 4}
+{"modo": "limite", "nos": 100, "req_por_s": 280.5, "http_201": 5869, "erros": {"500": 19, "ReadError": 5}, "latencia": {"n": 5893, "p50_ms": 212.0, "p95_ms": 288.9, "p99_ms": 4879.4, "max_ms": 11037.3, "media_ms": 341.6}, "perda_ou_excesso": 28}
+{"modo": "backlog", "nos": 100, "req_por_s": 52.8, "http_201": 100, "erros": {}, "latencia": {"n": 100, "p50_ms": 676.6, "p95_ms": 1593.9, "p99_ms": 1695.2, "max_ms": 1790.3, "media_ms": 843.8}, "perda_ou_excesso": 28}
+integridade: ok | chaves duplicadas: 0
+gravado em ..\docs\evidencias\analises\teste-carga\repeticoes\rodada-02\teste_carga_resultado.json
