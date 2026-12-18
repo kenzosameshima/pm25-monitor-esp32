@@ -1,0 +1,69 @@
+{
+  "janela_utc": [
+    "2026-11-11T18:00:00+00:00",
+    "2026-11-15T03:00:00+00:00"
+  ],
+  "horas_em_comum": 64,
+  "nos": {
+    "no-01": {
+      "total": {
+        "n": 64,
+        "media_no": 20.68,
+        "media_cetesb": 12.91,
+        "vies": 7.77,
+        "mae": 9.02,
+        "rmse": 11.75,
+        "pearson_r": 0.44,
+        "r2": 0.194,
+        "inclinacao": 0.606,
+        "intercepto": 12.86
+      },
+      "umidade_alta": {
+        "n": 0
+      },
+      "umidade_baixa": {
+        "n": 64,
+        "media_no": 20.68,
+        "media_cetesb": 12.91,
+        "vies": 7.77,
+        "mae": 9.02,
+        "rmse": 11.75,
+        "pearson_r": 0.44,
+        "r2": 0.194,
+        "inclinacao": 0.606,
+        "intercepto": 12.86
+      },
+      "sem_umidade": 0
+    },
+    "no-02": {
+      "total": {
+        "n": 64,
+        "media_no": 13.72,
+        "media_cetesb": 12.91,
+        "vies": 0.82,
+        "mae": 7.18,
+        "rmse": 9.19,
+        "pearson_r": 0.435,
+        "r2": 0.19,
+        "inclinacao": 0.626,
+        "intercepto": 5.65
+      },
+      "umidade_alta": {
+        "n": 0
+      },
+      "umidade_baixa": {
+        "n": 64,
+        "media_no": 13.72,
+        "media_cetesb": 12.91,
+        "vies": 0.82,
+        "mae": 7.18,
+        "rmse": 9.19,
+        "pearson_r": 0.435,
+        "r2": 0.19,
+        "inclinacao": 0.626,
+        "intercepto": 5.65
+      },
+      "sem_umidade": 0
+    }
+  }
+}

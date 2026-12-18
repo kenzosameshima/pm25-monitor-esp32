@@ -1,0 +1,42 @@
+SHA-256 do banco conferido: aca6c296bfb38534894915d33887e4e18ce48f4a162ddb6ed870036dc8702dd6
+
+Lacunas de leitura acima de 6 h (horário UTC, pelo relógio do sensor):
+    23.3 h: última 2026-10-21T00:18:00Z (boot 2) -> primeira 2026-10-21T23:36:00Z (boot 16, uptime 45 s)
+     6.6 h: última 2026-10-22T15:50:00Z (boot 52) -> primeira 2026-10-22T22:28:00Z (boot 82, uptime 59 s)
+    21.9 h: última 2026-10-23T01:22:00Z (boot 83) -> primeira 2026-10-23T23:15:00Z (boot 85, uptime 2104 s)
+    49.9 h: última 2026-10-24T23:17:00Z (boot 85) -> primeira 2026-10-27T01:11:00Z (boot 93, uptime 53 s)
+     7.5 h: última 2026-10-27T11:01:00Z (boot 108) -> primeira 2026-10-27T18:33:00Z (boot 138, uptime 907 s)
+   193.3 h: última 2026-10-27T21:26:00Z (boot 146) -> primeira 2026-11-04T22:46:00Z (boot 155, uptime 94 s)
+    31.1 h: última 2026-11-08T14:13:00Z (boot 155) -> primeira 2026-11-09T21:19:00Z (boot 167, uptime 99 s)
+     6.3 h: última 2026-11-11T11:01:00Z (boot 167) -> primeira 2026-11-11T17:18:00Z (boot 175, uptime 80 s)
+     9.4 h: última 2026-11-17T10:19:00Z (boot 191) -> primeira 2026-11-17T19:42:00Z (boot 194, uptime 56 s)
+
+Ciclo de reinícios de 22/10/2026 (um boot_id por linha):
+  boot 26 2026-10-22T09:00:00Z -> 2026-10-22T09:27:00Z leituras: 28 uptime máx.: 31732 s
+  boot 27 2026-10-22T09:29:00Z -> 2026-10-22T09:42:00Z leituras: 14 uptime máx.: 873 s
+  boot 28 2026-10-22T09:44:00Z -> 2026-10-22T09:57:00Z leituras: 14 uptime máx.: 872 s
+  boot 29 2026-10-22T09:59:00Z -> 2026-10-22T10:12:00Z leituras: 14 uptime máx.: 871 s
+  boot 30 2026-10-22T10:14:00Z -> 2026-10-22T10:27:00Z leituras: 14 uptime máx.: 870 s
+  boot 31 2026-10-22T10:29:00Z -> 2026-10-22T10:42:00Z leituras: 14 uptime máx.: 869 s
+  boot 32 2026-10-22T10:44:00Z -> 2026-10-22T10:57:00Z leituras: 14 uptime máx.: 868 s
+  boot 33 2026-10-22T10:59:00Z -> 2026-10-22T11:12:00Z leituras: 14 uptime máx.: 867 s
+  boot 34 2026-10-22T11:14:00Z -> 2026-10-22T11:27:00Z leituras: 14 uptime máx.: 866 s
+  boot 35 2026-10-22T11:29:00Z -> 2026-10-22T11:42:00Z leituras: 14 uptime máx.: 865 s
+  boot 36 2026-10-22T11:44:00Z -> 2026-10-22T11:57:00Z leituras: 14 uptime máx.: 864 s
+  boot 37 2026-10-22T11:59:00Z -> 2026-10-22T12:12:00Z leituras: 14 uptime máx.: 863 s
+  boot 38 2026-10-22T12:14:00Z -> 2026-10-22T12:27:00Z leituras: 14 uptime máx.: 862 s
+  boot 39 2026-10-22T12:29:00Z -> 2026-10-22T12:42:00Z leituras: 14 uptime máx.: 862 s
+  boot 40 2026-10-22T12:44:00Z -> 2026-10-22T12:57:00Z leituras: 14 uptime máx.: 861 s
+  boot 41 2026-10-22T12:59:00Z -> 2026-10-22T13:12:00Z leituras: 14 uptime máx.: 860 s
+  boot 42 2026-10-22T13:14:00Z -> 2026-10-22T13:27:00Z leituras: 14 uptime máx.: 859 s
+  boot 43 2026-10-22T13:29:00Z -> 2026-10-22T13:42:00Z leituras: 14 uptime máx.: 858 s
+  boot 44 2026-10-22T13:44:00Z -> 2026-10-22T13:57:00Z leituras: 14 uptime máx.: 857 s
+  boot 45 2026-10-22T13:59:00Z -> 2026-10-22T14:12:00Z leituras: 14 uptime máx.: 856 s
+  boot 46 2026-10-22T14:14:00Z -> 2026-10-22T14:27:00Z leituras: 14 uptime máx.: 855 s
+  boot 47 2026-10-22T14:29:00Z -> 2026-10-22T14:42:00Z leituras: 14 uptime máx.: 854 s
+  boot 48 2026-10-22T14:44:00Z -> 2026-10-22T14:57:00Z leituras: 14 uptime máx.: 853 s
+  boot 49 2026-10-22T14:59:00Z -> 2026-10-22T15:12:00Z leituras: 14 uptime máx.: 852 s
+  boot 50 2026-10-22T15:14:00Z -> 2026-10-22T15:27:00Z leituras: 14 uptime máx.: 851 s
+  boot 51 2026-10-22T15:29:00Z -> 2026-10-22T15:42:00Z leituras: 14 uptime máx.: 850 s
+  boot 52 2026-10-22T15:44:00Z -> 2026-10-22T15:50:00Z leituras: 7 uptime máx.: 429 s
+  26 inicializações com no máximo 14 leituras (uptime máximo ~870 s, ou seja, ~15 min)

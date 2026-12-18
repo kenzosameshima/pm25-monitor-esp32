@@ -12,6 +12,7 @@ Esta pasta reúne o que permite conferir os números do TCC sem depender dos ban
 | `analises/validacao-prospectiva-v2/` | Validação prospectiva das versões em produção (ridge v0 e v1, ridge, gradient boosting e MLP v2) com as previsões gravadas pelo job horário entre 15/11 e 24/11/2026 (banco de 11/11 a 23/11): CSV das horas avaliadas por nó, script (`validacao_prospectiva.py`) e incerteza do ganho sobre a persistência (usa `incerteza_ganho.py`). |
 | `analises/concordancia/` | Saídas da comparação entre os dois nós lado a lado (11/11 a 23/11/2026). |
 | `analises/rodada-final-2026-11-14/incerteza/` | Incerteza do ganho de previsão sobre a persistência: previsões horárias da validação e do teste final (`previsoes_validacao_e_teste.csv`), scripts (`dump_previsoes.py`, `incerteza_ganho.py`), resultados em JSON (intervalos por bootstrap em blocos e teste de Diebold-Mariano) e conferência com o relatório da rodada. |
+| `analises/operacao-no-02/` | Operação do nó 2 em quatro janelas (31 dias originais, janela efetiva de 21/10 a 23/11, zona sul de 21/10 a 10/11 e lado a lado de 12/11 a 23/11) com as mesmas métricas operacionais e analíticas do nó 1 (`periodo.json`, completude diária, perfis por hora e por dia da semana), comparação dos dois nós com a referência da CETESB nas mesmas horas (`comparar_nos_cetesb.py`) e lacunas longas e ciclo de reinícios do nó 2 (`lacunas_e_reinicios_no-02.py`, com o hash do banco conferido). |
 
 ## Por que os bancos (`.db`) não estão no repositório
 

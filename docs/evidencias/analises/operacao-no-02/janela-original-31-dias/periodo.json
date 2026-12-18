@@ -1,0 +1,364 @@
+{
+  "periodo": {
+    "inicio": "2026-10-09",
+    "fim": "2026-11-08",
+    "dias": 31,
+    "fuso": "America/Sao_Paulo (UTC-3)",
+    "inicio_utc": "2026-10-09T03:00:00Z",
+    "fim_utc_exclusivo": "2026-11-09T03:00:00Z"
+  },
+  "regras": {
+    "min_leituras_por_hora": 45,
+    "min_horas_validas_por_dia": 18,
+    "hora_suspeita": {
+      "fracao_de_leituras_abaixo": 0.25,
+      "pm25_abaixo_ug_m3": 0.5,
+      "ou_media_abaixo_ug_m3": 1.0,
+      "incluidas_nas_estatisticas": false
+    }
+  },
+  "banco": "pm25-congelado-2026-10-09_2026-11-08.db",
+  "nos": {
+    "no-01": {
+      "operacional": {
+        "periodo_dias": 31,
+        "leituras_esperadas": 44640,
+        "minutos_com_leitura": 43390,
+        "completude": 0.972,
+        "maior_lacuna_min": 542,
+        "mensagens_perdidas": 0,
+        "reinicios": 32,
+        "duplicatas_descartadas": 67,
+        "rssi_medio_dbm": -44.19,
+        "lacunas_min": {
+          "comunicacao": 0,
+          "aquisicao": 0,
+          "reinicio": 999,
+          "bordas": 251,
+          "total": 1250
+        }
+      },
+      "pm25": {
+        "horas_validas": 651,
+        "horas_suspeitas": 70,
+        "horas_esperadas": 744,
+        "media": 21.4596,
+        "mediana": 19.6517,
+        "p5": 3.2925,
+        "p95": 44.9433,
+        "maximo_horario": 116.0883,
+        "desvio_padrao": 15.1546,
+        "dias_validos_24h": 26,
+        "referencias": {
+          "OMS 2021 nível-guia (15)": {
+            "limite_ug_m3": 15.0,
+            "horas": {
+              "acima": 373,
+              "total": 651,
+              "fracao": 0.573
+            },
+            "medias_24h": {
+              "acima": 20,
+              "total": 26,
+              "fracao": 0.7692
+            }
+          },
+          "OMS 2021 meta intermediária 4 (25)": {
+            "limite_ug_m3": 25.0,
+            "horas": {
+              "acima": 262,
+              "total": 651,
+              "fracao": 0.4025
+            },
+            "medias_24h": {
+              "acima": 10,
+              "total": 26,
+              "fracao": 0.3846
+            }
+          },
+          "OMS 2021 meta intermediária 3 (37,5)": {
+            "limite_ug_m3": 37.5,
+            "horas": {
+              "acima": 96,
+              "total": 651,
+              "fracao": 0.1475
+            },
+            "medias_24h": {
+              "acima": 1,
+              "total": 26,
+              "fracao": 0.0385
+            }
+          },
+          "OMS 2021 meta intermediária 2 (50)": {
+            "limite_ug_m3": 50.0,
+            "horas": {
+              "acima": 17,
+              "total": 651,
+              "fracao": 0.0261
+            },
+            "medias_24h": {
+              "acima": 0,
+              "total": 26,
+              "fracao": 0.0
+            }
+          },
+          "OMS 2021 meta intermediária 1 (75)": {
+            "limite_ug_m3": 75.0,
+            "horas": {
+              "acima": 4,
+              "total": 651,
+              "fracao": 0.0061
+            },
+            "medias_24h": {
+              "acima": 0,
+              "total": 26,
+              "fracao": 0.0
+            }
+          },
+          "CONAMA 506/2024 PI-1 (60)": {
+            "limite_ug_m3": 60.0,
+            "horas": {
+              "acima": 5,
+              "total": 651,
+              "fracao": 0.0077
+            },
+            "medias_24h": {
+              "acima": 0,
+              "total": 26,
+              "fracao": 0.0
+            }
+          },
+          "CONAMA 506/2024 PI-2 (50, em vigor desde 2025)": {
+            "limite_ug_m3": 50.0,
+            "horas": {
+              "acima": 17,
+              "total": 651,
+              "fracao": 0.0261
+            },
+            "medias_24h": {
+              "acima": 0,
+              "total": 26,
+              "fracao": 0.0
+            }
+          },
+          "CONAMA 506/2024 PI-3 (37)": {
+            "limite_ug_m3": 37.0,
+            "horas": {
+              "acima": 105,
+              "total": 651,
+              "fracao": 0.1613
+            },
+            "medias_24h": {
+              "acima": 1,
+              "total": 26,
+              "fracao": 0.0385
+            }
+          },
+          "CONAMA 506/2024 PI-4 (25)": {
+            "limite_ug_m3": 25.0,
+            "horas": {
+              "acima": 262,
+              "total": 651,
+              "fracao": 0.4025
+            },
+            "medias_24h": {
+              "acima": 10,
+              "total": 26,
+              "fracao": 0.3846
+            }
+          },
+          "CONAMA 506/2024 PF (15)": {
+            "limite_ug_m3": 15.0,
+            "horas": {
+              "acima": 373,
+              "total": 651,
+              "fracao": 0.573
+            },
+            "medias_24h": {
+              "acima": 20,
+              "total": 26,
+              "fracao": 0.7692
+            }
+          }
+        }
+      }
+    },
+    "no-02": {
+      "operacional": {
+        "periodo_dias": 31,
+        "leituras_esperadas": 44640,
+        "minutos_com_leitura": 8318,
+        "completude": 0.1863,
+        "maior_lacuna_min": 17118,
+        "mensagens_perdidas": 0,
+        "reinicios": 37,
+        "duplicatas_descartadas": 440,
+        "rssi_medio_dbm": -76.45,
+        "lacunas_min": {
+          "comunicacao": 0,
+          "aquisicao": 75,
+          "reinicio": 18363,
+          "bordas": 17884,
+          "total": 36322
+        }
+      },
+      "pm25": {
+        "horas_validas": 76,
+        "horas_suspeitas": 59,
+        "horas_esperadas": 744,
+        "media": 23.259,
+        "mediana": 23.6258,
+        "p5": 1.3292,
+        "p95": 64.3229,
+        "maximo_horario": 112.7017,
+        "desvio_padrao": 21.5336,
+        "dias_validos_24h": 2,
+        "referencias": {
+          "OMS 2021 nível-guia (15)": {
+            "limite_ug_m3": 15.0,
+            "horas": {
+              "acima": 43,
+              "total": 76,
+              "fracao": 0.5658
+            },
+            "medias_24h": {
+              "acima": 2,
+              "total": 2,
+              "fracao": 1.0
+            }
+          },
+          "OMS 2021 meta intermediária 4 (25)": {
+            "limite_ug_m3": 25.0,
+            "horas": {
+              "acima": 37,
+              "total": 76,
+              "fracao": 0.4868
+            },
+            "medias_24h": {
+              "acima": 2,
+              "total": 2,
+              "fracao": 1.0
+            }
+          },
+          "OMS 2021 meta intermediária 3 (37,5)": {
+            "limite_ug_m3": 37.5,
+            "horas": {
+              "acima": 15,
+              "total": 76,
+              "fracao": 0.1974
+            },
+            "medias_24h": {
+              "acima": 1,
+              "total": 2,
+              "fracao": 0.5
+            }
+          },
+          "OMS 2021 meta intermediária 2 (50)": {
+            "limite_ug_m3": 50.0,
+            "horas": {
+              "acima": 6,
+              "total": 76,
+              "fracao": 0.0789
+            },
+            "medias_24h": {
+              "acima": 0,
+              "total": 2,
+              "fracao": 0.0
+            }
+          },
+          "OMS 2021 meta intermediária 1 (75)": {
+            "limite_ug_m3": 75.0,
+            "horas": {
+              "acima": 1,
+              "total": 76,
+              "fracao": 0.0132
+            },
+            "medias_24h": {
+              "acima": 0,
+              "total": 2,
+              "fracao": 0.0
+            }
+          },
+          "CONAMA 506/2024 PI-1 (60)": {
+            "limite_ug_m3": 60.0,
+            "horas": {
+              "acima": 5,
+              "total": 76,
+              "fracao": 0.0658
+            },
+            "medias_24h": {
+              "acima": 0,
+              "total": 2,
+              "fracao": 0.0
+            }
+          },
+          "CONAMA 506/2024 PI-2 (50, em vigor desde 2025)": {
+            "limite_ug_m3": 50.0,
+            "horas": {
+              "acima": 6,
+              "total": 76,
+              "fracao": 0.0789
+            },
+            "medias_24h": {
+              "acima": 0,
+              "total": 2,
+              "fracao": 0.0
+            }
+          },
+          "CONAMA 506/2024 PI-3 (37)": {
+            "limite_ug_m3": 37.0,
+            "horas": {
+              "acima": 16,
+              "total": 76,
+              "fracao": 0.2105
+            },
+            "medias_24h": {
+              "acima": 1,
+              "total": 2,
+              "fracao": 0.5
+            }
+          },
+          "CONAMA 506/2024 PI-4 (25)": {
+            "limite_ug_m3": 25.0,
+            "horas": {
+              "acima": 37,
+              "total": 76,
+              "fracao": 0.4868
+            },
+            "medias_24h": {
+              "acima": 2,
+              "total": 2,
+              "fracao": 1.0
+            }
+          },
+          "CONAMA 506/2024 PF (15)": {
+            "limite_ug_m3": 15.0,
+            "horas": {
+              "acima": 43,
+              "total": 76,
+              "fracao": 0.5658
+            },
+            "medias_24h": {
+              "acima": 2,
+              "total": 2,
+              "fracao": 1.0
+            }
+          }
+        }
+      }
+    }
+  },
+  "limiares_ug_m3_24h": {
+    "OMS 2021 nível-guia (15)": 15.0,
+    "OMS 2021 meta intermediária 4 (25)": 25.0,
+    "OMS 2021 meta intermediária 3 (37,5)": 37.5,
+    "OMS 2021 meta intermediária 2 (50)": 50.0,
+    "OMS 2021 meta intermediária 1 (75)": 75.0,
+    "CONAMA 506/2024 PI-1 (60)": 60.0,
+    "CONAMA 506/2024 PI-2 (50, em vigor desde 2025)": 50.0,
+    "CONAMA 506/2024 PI-3 (37)": 37.0,
+    "CONAMA 506/2024 PI-4 (25)": 25.0,
+    "CONAMA 506/2024 PF (15)": 15.0
+  },
+  "observacao_limiares": "Os limites são de média de 24 h. A contagem em 'horas' aplica o mesmo valor às médias horárias, apenas como referência: não existe limite horário de PM2,5 na OMS nem no CONAMA."
+}
