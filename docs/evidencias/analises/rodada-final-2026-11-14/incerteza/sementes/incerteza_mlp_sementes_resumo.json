@@ -1,0 +1,712 @@
+{
+  "42": {
+    "conferencia": {
+      "validation": {
+        "rmse_aqui": 8.077796834817457,
+        "rmse_relatorio": 8.077796834817457,
+        "dif_abs": 0.0
+      },
+      "test": {
+        "rmse_aqui": 5.240019240041988,
+        "rmse_relatorio": 5.240019240041988,
+        "dif_abs": 0.0
+      }
+    },
+    "teste_final": {
+      "rmse": {
+        "ganho": 0.07070301081577646,
+        "bloco_1h": {
+          "ic95": [
+            0.017777748134944735,
+            0.12011452424254274
+          ],
+          "prob_ganho_positivo": 0.9947
+        },
+        "bloco_6h": {
+          "ic95": [
+            0.011938066406302416,
+            0.11792834222128533
+          ],
+          "prob_ganho_positivo": 0.9908
+        },
+        "bloco_12h": {
+          "ic95": [
+            0.01635976322386694,
+            0.09582542972002826
+          ],
+          "prob_ganho_positivo": 0.9959
+        }
+      },
+      "mae": {
+        "ganho": 0.10319320836708756,
+        "bloco_1h": {
+          "ic95": [
+            0.041583204048536056,
+            0.1641305621429274
+          ],
+          "prob_ganho_positivo": 0.9993
+        },
+        "bloco_6h": {
+          "ic95": [
+            0.0397062837075069,
+            0.15823894565095586
+          ],
+          "prob_ganho_positivo": 0.9994
+        },
+        "bloco_12h": {
+          "ic95": [
+            0.051470287722611786,
+            0.1416442122563898
+          ],
+          "prob_ganho_positivo": 1.0
+        }
+      },
+      "dm_quadratico": {
+        "estatistica": 2.5492782473287336,
+        "p_bilateral": 0.012730494521359811,
+        "p_unilateral": 0.006365247260679906
+      },
+      "dm_absoluto": {
+        "estatistica": 3.2587213900072,
+        "p_bilateral": 0.0016514624059670116,
+        "p_unilateral": 0.0008257312029835058
+      },
+      "sem_3_maiores_diferencas": {
+        "participacao_na_soma_da_diferenca_quadratica": 0.4491931209631978,
+        "ganho_rmse": 0.047621195670779604
+      }
+    },
+    "todas": {
+      "rmse": {
+        "ganho": 0.05543934350144475,
+        "bloco_1h": {
+          "ic95": [
+            0.0054693446283336925,
+            0.10940256351585373
+          ],
+          "prob_ganho_positivo": 0.9868
+        },
+        "bloco_6h": {
+          "ic95": [
+            0.00698848680089314,
+            0.10557080042463488
+          ],
+          "prob_ganho_positivo": 0.9873
+        },
+        "bloco_12h": {
+          "ic95": [
+            0.014446357358636077,
+            0.09325957526561761
+          ],
+          "prob_ganho_positivo": 0.9953
+        }
+      },
+      "mae": {
+        "ganho": 0.02556729958570847,
+        "bloco_1h": {
+          "ic95": [
+            -0.017562270735774627,
+            0.06543625364658229
+          ],
+          "prob_ganho_positivo": 0.8799
+        },
+        "bloco_6h": {
+          "ic95": [
+            -0.023280715582430105,
+            0.06914937536857386
+          ],
+          "prob_ganho_positivo": 0.8492
+        },
+        "bloco_12h": {
+          "ic95": [
+            -0.02635107009883024,
+            0.0644520661614751
+          ],
+          "prob_ganho_positivo": 0.8346
+        }
+      },
+      "dm_quadratico": {
+        "estatistica": 2.0279487110472507,
+        "p_bilateral": 0.04339625756260271,
+        "p_unilateral": 0.021698128781301354
+      },
+      "dm_absoluto": {
+        "estatistica": 1.1575403906381359,
+        "p_bilateral": 0.24791761580800412,
+        "p_unilateral": 0.12395880790400206
+      },
+      "sem_3_maiores_diferencas": {
+        "participacao_na_soma_da_diferenca_quadratica": 0.6494387438283137,
+        "ganho_rmse": 0.023029434518064718
+      }
+    }
+  },
+  "43": {
+    "conferencia": {
+      "validation": {
+        "rmse_aqui": 8.147884356704685,
+        "rmse_relatorio": 8.147884356704685,
+        "dif_abs": 0.0
+      },
+      "test": {
+        "rmse_aqui": 5.245398331967785,
+        "rmse_relatorio": 5.245398331967785,
+        "dif_abs": 0.0
+      }
+    },
+    "teste_final": {
+      "rmse": {
+        "ganho": 0.06974904982781116,
+        "bloco_1h": {
+          "ic95": [
+            0.024985104866207367,
+            0.11120660359158563
+          ],
+          "prob_ganho_positivo": 0.9979
+        },
+        "bloco_6h": {
+          "ic95": [
+            0.01586933305886992,
+            0.10736670976100608
+          ],
+          "prob_ganho_positivo": 0.9953
+        },
+        "bloco_12h": {
+          "ic95": [
+            0.01769949386933521,
+            0.09147514439308117
+          ],
+          "prob_ganho_positivo": 0.9982
+        }
+      },
+      "mae": {
+        "ganho": 0.09607593549888349,
+        "bloco_1h": {
+          "ic95": [
+            0.04590379410112956,
+            0.14693598589426415
+          ],
+          "prob_ganho_positivo": 1.0
+        },
+        "bloco_6h": {
+          "ic95": [
+            0.040588326336736986,
+            0.14071146066389362
+          ],
+          "prob_ganho_positivo": 0.9997
+        },
+        "bloco_12h": {
+          "ic95": [
+            0.048328176852213064,
+            0.12863209032670858
+          ],
+          "prob_ganho_positivo": 1.0
+        }
+      },
+      "dm_quadratico": {
+        "estatistica": 2.8954063388413127,
+        "p_bilateral": 0.004894868596313811,
+        "p_unilateral": 0.0024474342981569055
+      },
+      "dm_absoluto": {
+        "estatistica": 3.6640616098420917,
+        "p_bilateral": 0.0004476223241287579,
+        "p_unilateral": 0.00022381116206437895
+      },
+      "sem_3_maiores_diferencas": {
+        "participacao_na_soma_da_diferenca_quadratica": 0.425427784238886,
+        "ganho_rmse": 0.04906617259343382
+      }
+    },
+    "todas": {
+      "rmse": {
+        "ganho": 0.04812972605226029,
+        "bloco_1h": {
+          "ic95": [
+            -0.0019229026860275097,
+            0.10598511534264592
+          ],
+          "prob_ganho_positivo": 0.9688
+        },
+        "bloco_6h": {
+          "ic95": [
+            -0.00534954794925127,
+            0.09314873967876833
+          ],
+          "prob_ganho_positivo": 0.9595
+        },
+        "bloco_12h": {
+          "ic95": [
+            -4.9753046913802686e-05,
+            0.08070989227648223
+          ],
+          "prob_ganho_positivo": 0.9749
+        }
+      },
+      "mae": {
+        "ganho": 0.013355379013157309,
+        "bloco_1h": {
+          "ic95": [
+            -0.03451482853236509,
+            0.0573106648734544
+          ],
+          "prob_ganho_positivo": 0.7175
+        },
+        "bloco_6h": {
+          "ic95": [
+            -0.05062411093061492,
+            0.06113504585014704
+          ],
+          "prob_ganho_positivo": 0.6501
+        },
+        "bloco_12h": {
+          "ic95": [
+            -0.052173567228481495,
+            0.05615664517127085
+          ],
+          "prob_ganho_positivo": 0.6328
+        }
+      },
+      "dm_quadratico": {
+        "estatistica": 1.6518074523561388,
+        "p_bilateral": 0.09955777293960935,
+        "p_unilateral": 0.049778886469804676
+      },
+      "dm_absoluto": {
+        "estatistica": 0.557930642714611,
+        "p_bilateral": 0.5772830813886545,
+        "p_unilateral": 0.28864154069432724
+      },
+      "sem_3_maiores_diferencas": {
+        "participacao_na_soma_da_diferenca_quadratica": 0.7520156331966228,
+        "ganho_rmse": 0.014132479289676536
+      }
+    }
+  },
+  "44": {
+    "conferencia": {
+      "validation": {
+        "rmse_aqui": 8.133181324177302,
+        "rmse_relatorio": 8.133181324177302,
+        "dif_abs": 0.0
+      },
+      "test": {
+        "rmse_aqui": 5.087386790984975,
+        "rmse_relatorio": 5.087386790984975,
+        "dif_abs": 0.0
+      }
+    },
+    "teste_final": {
+      "rmse": {
+        "ganho": 0.09777178076925463,
+        "bloco_1h": {
+          "ic95": [
+            0.029604021765834303,
+            0.1612740920942816
+          ],
+          "prob_ganho_positivo": 0.9974
+        },
+        "bloco_6h": {
+          "ic95": [
+            0.026799735242409525,
+            0.1583998500066388
+          ],
+          "prob_ganho_positivo": 0.9979
+        },
+        "bloco_12h": {
+          "ic95": [
+            0.028689631238557837,
+            0.12880621846817278
+          ],
+          "prob_ganho_positivo": 0.9987
+        }
+      },
+      "mae": {
+        "ganho": 0.14043401283406054,
+        "bloco_1h": {
+          "ic95": [
+            0.0688622905750925,
+            0.213038710878454
+          ],
+          "prob_ganho_positivo": 1.0
+        },
+        "bloco_6h": {
+          "ic95": [
+            0.0670472630947556,
+            0.20559083174405202
+          ],
+          "prob_ganho_positivo": 1.0
+        },
+        "bloco_12h": {
+          "ic95": [
+            0.07354539039097067,
+            0.17923392726782994
+          ],
+          "prob_ganho_positivo": 1.0
+        }
+      },
+      "dm_quadratico": {
+        "estatistica": 2.729195133707981,
+        "p_bilateral": 0.00782359396509478,
+        "p_unilateral": 0.00391179698254739
+      },
+      "dm_absoluto": {
+        "estatistica": 3.6953828374634052,
+        "p_bilateral": 0.0004031171636746679,
+        "p_unilateral": 0.00020155858183733394
+      },
+      "sem_3_maiores_diferencas": {
+        "participacao_na_soma_da_diferenca_quadratica": 0.448243127002589,
+        "ganho_rmse": 0.06564720512537248
+      }
+    },
+    "todas": {
+      "rmse": {
+        "ganho": 0.05307843390020728,
+        "bloco_1h": {
+          "ic95": [
+            -0.005956563895085792,
+            0.12246402349082142
+          ],
+          "prob_ganho_positivo": 0.9568
+        },
+        "bloco_6h": {
+          "ic95": [
+            -0.004137304790475976,
+            0.10912963650429924
+          ],
+          "prob_ganho_positivo": 0.9657
+        },
+        "bloco_12h": {
+          "ic95": [
+            0.00538955091868317,
+            0.09359928045677081
+          ],
+          "prob_ganho_positivo": 0.985
+        }
+      },
+      "mae": {
+        "ganho": 0.02848220862594586,
+        "bloco_1h": {
+          "ic95": [
+            -0.02121781835010026,
+            0.07555006330130473
+          ],
+          "prob_ganho_positivo": 0.8736
+        },
+        "bloco_6h": {
+          "ic95": [
+            -0.03538628703552838,
+            0.08180210187177087
+          ],
+          "prob_ganho_positivo": 0.8132
+        },
+        "bloco_12h": {
+          "ic95": [
+            -0.03577786571094264,
+            0.07597199920649775
+          ],
+          "prob_ganho_positivo": 0.8046
+        }
+      },
+      "dm_quadratico": {
+        "estatistica": 1.6055373299090792,
+        "p_bilateral": 0.10936505135392739,
+        "p_unilateral": 0.054682525676963696
+      },
+      "dm_absoluto": {
+        "estatistica": 1.1187811850347067,
+        "p_bilateral": 0.26407524618105466,
+        "p_unilateral": 0.13203762309052733
+      },
+      "sem_3_maiores_diferencas": {
+        "participacao_na_soma_da_diferenca_quadratica": 0.7465460367954228,
+        "ganho_rmse": 0.015179570610489357
+      }
+    }
+  },
+  "45": {
+    "conferencia": {
+      "validation": {
+        "rmse_aqui": 8.07918391953613,
+        "rmse_relatorio": 8.07918391953613,
+        "dif_abs": 0.0
+      },
+      "test": {
+        "rmse_aqui": 5.293357695483783,
+        "rmse_relatorio": 5.293357695483783,
+        "dif_abs": 0.0
+      }
+    },
+    "teste_final": {
+      "rmse": {
+        "ganho": 0.06124364363043788,
+        "bloco_1h": {
+          "ic95": [
+            -0.013467790645401967,
+            0.1334391016149157
+          ],
+          "prob_ganho_positivo": 0.9498
+        },
+        "bloco_6h": {
+          "ic95": [
+            -0.012424610615177077,
+            0.1356908508862166
+          ],
+          "prob_ganho_positivo": 0.9456
+        },
+        "bloco_12h": {
+          "ic95": [
+            -0.005813561886190114,
+            0.09381481971897802
+          ],
+          "prob_ganho_positivo": 0.9616
+        }
+      },
+      "mae": {
+        "ganho": 0.10765442619084375,
+        "bloco_1h": {
+          "ic95": [
+            0.03792947749928613,
+            0.18070542994753366
+          ],
+          "prob_ganho_positivo": 0.9985
+        },
+        "bloco_6h": {
+          "ic95": [
+            0.025483825112502124,
+            0.1855091425230297
+          ],
+          "prob_ganho_positivo": 0.9965
+        },
+        "bloco_12h": {
+          "ic95": [
+            0.04261502896583149,
+            0.1468258305319997
+          ],
+          "prob_ganho_positivo": 0.9999
+        }
+      },
+      "dm_quadratico": {
+        "estatistica": 1.6114402026950672,
+        "p_bilateral": 0.11107221015091236,
+        "p_unilateral": 0.05553610507545618
+      },
+      "dm_absoluto": {
+        "estatistica": 2.9084613408941813,
+        "p_bilateral": 0.004714246326878172,
+        "p_unilateral": 0.002357123163439086
+      },
+      "sem_3_maiores_diferencas": {
+        "participacao_na_soma_da_diferenca_quadratica": 0.7940955709089216,
+        "ganho_rmse": 0.014650259125900233
+      }
+    },
+    "todas": {
+      "rmse": {
+        "ganho": 0.054109264947483915,
+        "bloco_1h": {
+          "ic95": [
+            -0.0014331405090286069,
+            0.1195362705375744
+          ],
+          "prob_ganho_positivo": 0.9695
+        },
+        "bloco_6h": {
+          "ic95": [
+            0.0007937651486417103,
+            0.10599543541010328
+          ],
+          "prob_ganho_positivo": 0.9763
+        },
+        "bloco_12h": {
+          "ic95": [
+            0.007321928315924504,
+            0.09472932408184152
+          ],
+          "prob_ganho_positivo": 0.9864
+        }
+      },
+      "mae": {
+        "ganho": 0.02988123708044632,
+        "bloco_1h": {
+          "ic95": [
+            -0.018210410592223756,
+            0.07485836049835508
+          ],
+          "prob_ganho_positivo": 0.8934
+        },
+        "bloco_6h": {
+          "ic95": [
+            -0.02800450230358659,
+            0.07827739879177312
+          ],
+          "prob_ganho_positivo": 0.8583
+        },
+        "bloco_12h": {
+          "ic95": [
+            -0.028418352785583887,
+            0.07331256878385789
+          ],
+          "prob_ganho_positivo": 0.8464
+        }
+      },
+      "dm_quadratico": {
+        "estatistica": 1.6924082203898672,
+        "p_bilateral": 0.09154457454341708,
+        "p_unilateral": 0.04577228727170854
+      },
+      "dm_absoluto": {
+        "estatistica": 1.2167183856528594,
+        "p_bilateral": 0.22461081644379963,
+        "p_unilateral": 0.11230540822189981
+      },
+      "sem_3_maiores_diferencas": {
+        "participacao_na_soma_da_diferenca_quadratica": 0.7337415751124007,
+        "ganho_rmse": 0.017031686560527337
+      }
+    }
+  },
+  "46": {
+    "conferencia": {
+      "validation": {
+        "rmse_aqui": 8.228094521238544,
+        "rmse_relatorio": 8.228094521238544,
+        "dif_abs": 0.0
+      },
+      "test": {
+        "rmse_aqui": 5.21197829107288,
+        "rmse_relatorio": 5.21197829107288,
+        "dif_abs": 0.0
+      }
+    },
+    "teste_final": {
+      "rmse": {
+        "ganho": 0.07567596382551633,
+        "bloco_1h": {
+          "ic95": [
+            0.025249385907525523,
+            0.12250179639938552
+          ],
+          "prob_ganho_positivo": 0.9978
+        },
+        "bloco_6h": {
+          "ic95": [
+            0.029851519444455167,
+            0.1206161205040143
+          ],
+          "prob_ganho_positivo": 0.9989
+        },
+        "bloco_12h": {
+          "ic95": [
+            0.03305407417423302,
+            0.09847113494097678
+          ],
+          "prob_ganho_positivo": 0.9998
+        }
+      },
+      "mae": {
+        "ganho": 0.10031770856991451,
+        "bloco_1h": {
+          "ic95": [
+            0.04887401238968852,
+            0.1546404703716552
+          ],
+          "prob_ganho_positivo": 1.0
+        },
+        "bloco_6h": {
+          "ic95": [
+            0.047689263094898106,
+            0.1531900545899096
+          ],
+          "prob_ganho_positivo": 0.9997
+        },
+        "bloco_12h": {
+          "ic95": [
+            0.054259883691175945,
+            0.14138455289898239
+          ],
+          "prob_ganho_positivo": 1.0
+        }
+      },
+      "dm_quadratico": {
+        "estatistica": 2.79137999095418,
+        "p_bilateral": 0.0065785886352722565,
+        "p_unilateral": 0.0032892943176361282
+      },
+      "dm_absoluto": {
+        "estatistica": 3.5969600992660387,
+        "p_bilateral": 0.0005591947183683709,
+        "p_unilateral": 0.00027959735918418546
+      },
+      "sem_3_maiores_diferencas": {
+        "participacao_na_soma_da_diferenca_quadratica": 0.43222248341042424,
+        "ganho_rmse": 0.052537982262779837
+      }
+    },
+    "todas": {
+      "rmse": {
+        "ganho": 0.04061951177098455,
+        "bloco_1h": {
+          "ic95": [
+            0.0056703008959341555,
+            0.07705514623404026
+          ],
+          "prob_ganho_positivo": 0.987
+        },
+        "bloco_6h": {
+          "ic95": [
+            0.006302740494659486,
+            0.0781036757906528
+          ],
+          "prob_ganho_positivo": 0.9894
+        },
+        "bloco_12h": {
+          "ic95": [
+            0.010994287141873886,
+            0.07602483359478181
+          ],
+          "prob_ganho_positivo": 0.9964
+        }
+      },
+      "mae": {
+        "ganho": 0.022246419409460483,
+        "bloco_1h": {
+          "ic95": [
+            -0.01694155702577118,
+            0.059768037635228664
+          ],
+          "prob_ganho_positivo": 0.868
+        },
+        "bloco_6h": {
+          "ic95": [
+            -0.01999120620013779,
+            0.06079068644982271
+          ],
+          "prob_ganho_positivo": 0.8543
+        },
+        "bloco_12h": {
+          "ic95": [
+            -0.02206502460051429,
+            0.059645574424560206
+          ],
+          "prob_ganho_positivo": 0.8349
+        }
+      },
+      "dm_quadratico": {
+        "estatistica": 2.2282617766465513,
+        "p_bilateral": 0.026559815603799924,
+        "p_unilateral": 0.013279907801899962
+      },
+      "dm_absoluto": {
+        "estatistica": 1.1090350147050403,
+        "p_bilateral": 0.26825046644839745,
+        "p_unilateral": 0.13412523322419873
+      },
+      "sem_3_maiores_diferencas": {
+        "participacao_na_soma_da_diferenca_quadratica": 0.4907877957061692,
+        "ganho_rmse": 0.0252873425831337
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+semente 42: dif_rmse_relatorio val=0.00e+00 teste=0.00e+00 | teste RMSE +0.0707 b6=[+0.012,+0.118] DMq p=0.013
+semente 43: dif_rmse_relatorio val=0.00e+00 teste=0.00e+00 | teste RMSE +0.0697 b6=[+0.016,+0.107] DMq p=0.005
+semente 44: dif_rmse_relatorio val=0.00e+00 teste=0.00e+00 | teste RMSE +0.0978 b6=[+0.027,+0.158] DMq p=0.008
+semente 45: dif_rmse_relatorio val=0.00e+00 teste=0.00e+00 | teste RMSE +0.0612 b6=[-0.012,+0.136] DMq p=0.111
+semente 46: dif_rmse_relatorio val=0.00e+00 teste=0.00e+00 | teste RMSE +0.0757 b6=[+0.030,+0.121] DMq p=0.007
+resumo gravado em ..\docs\evidencias\analises\rodada-final-2026-11-14\incerteza\sementes

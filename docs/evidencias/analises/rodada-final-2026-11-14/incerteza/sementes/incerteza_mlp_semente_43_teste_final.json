@@ -1,0 +1,73 @@
+{
+  "arquivo": "..\\docs\\evidencias\\analises\\rodada-final-2026-11-14\\incerteza\\sementes\\previsoes_mlp_semente_43.csv",
+  "janela": "teste_final",
+  "n": 80,
+  "semente": 20261218,
+  "reamostragens": 10000,
+  "modelos": {
+    "mlp": {
+      "rmse": {
+        "ganho": 0.06974904982781116,
+        "bloco_1h": {
+          "ic95": [
+            0.024985104866207367,
+            0.11120660359158563
+          ],
+          "prob_ganho_positivo": 0.9979
+        },
+        "bloco_6h": {
+          "ic95": [
+            0.01586933305886992,
+            0.10736670976100608
+          ],
+          "prob_ganho_positivo": 0.9953
+        },
+        "bloco_12h": {
+          "ic95": [
+            0.01769949386933521,
+            0.09147514439308117
+          ],
+          "prob_ganho_positivo": 0.9982
+        }
+      },
+      "mae": {
+        "ganho": 0.09607593549888349,
+        "bloco_1h": {
+          "ic95": [
+            0.04590379410112956,
+            0.14693598589426415
+          ],
+          "prob_ganho_positivo": 1.0
+        },
+        "bloco_6h": {
+          "ic95": [
+            0.040588326336736986,
+            0.14071146066389362
+          ],
+          "prob_ganho_positivo": 0.9997
+        },
+        "bloco_12h": {
+          "ic95": [
+            0.048328176852213064,
+            0.12863209032670858
+          ],
+          "prob_ganho_positivo": 1.0
+        }
+      },
+      "dm_quadratico": {
+        "estatistica": 2.8954063388413127,
+        "p_bilateral": 0.004894868596313811,
+        "p_unilateral": 0.0024474342981569055
+      },
+      "dm_absoluto": {
+        "estatistica": 3.6640616098420917,
+        "p_bilateral": 0.0004476223241287579,
+        "p_unilateral": 0.00022381116206437895
+      },
+      "sem_3_maiores_diferencas": {
+        "participacao_na_soma_da_diferenca_quadratica": 0.425427784238886,
+        "ganho_rmse": 0.04906617259343382
+      }
+    }
+  }
+}
