@@ -27,3 +27,8 @@ android/captures/
 
 # roteiro de fala da apresentação do TCC (uso pessoal)
 docs/roteiro-apresentacao-tcc.md
+
+# notas internas e rascunhos do texto do TCC (uso pessoal; o texto final é o documento do TCC)
+docs/planejamento-e-estado.md
+docs/adr/0002-cache-do-app-em-arquivo-em-vez-de-room.md
+docs/texto-tcc/
