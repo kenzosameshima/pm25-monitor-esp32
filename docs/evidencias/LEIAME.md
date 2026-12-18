@@ -10,6 +10,7 @@ Esta pasta reúne o que permite conferir os números do TCC sem depender dos ban
 | `hashes/` | `SHA256SUMS.txt`: SHA-256 dos três bancos congelados e do log de testes. |
 | `analises/rodada-final-2026-11-14/` | Saídas dos scripts de análise sobre o banco de 09/10 a 14/11/2026: métricas operacionais, comparação com a estação da CETESB, perfis, previsões e análise por dobra. |
 | `analises/concordancia/` | Saídas da comparação entre os dois nós lado a lado (11/11 a 23/11/2026). |
+| `analises/rodada-final-2026-11-14/incerteza/` | Incerteza do ganho de previsão sobre a persistência: previsões horárias da validação e do teste final (`previsoes_validacao_e_teste.csv`), scripts (`dump_previsoes.py`, `incerteza_ganho.py`), resultados em JSON (intervalos por bootstrap em blocos e teste de Diebold-Mariano) e conferência com o relatório da rodada. |
 
 ## Por que os bancos (`.db`) não estão no repositório
 

@@ -1,0 +1,32 @@
+{
+  "ridge/validation": {
+    "rmse_aqui": 8.067237770792907,
+    "rmse_relatorio": 8.067237770792907,
+    "dif_abs": 0.0
+  },
+  "ridge/test": {
+    "rmse_aqui": 5.199687629728907,
+    "rmse_relatorio": 5.199687629728907,
+    "dif_abs": 0.0
+  },
+  "gboost/validation": {
+    "rmse_aqui": 9.087431777701896,
+    "rmse_relatorio": 9.058127586085146,
+    "dif_abs": 0.029304191616750686
+  },
+  "gboost/test": {
+    "rmse_aqui": 6.191617421587036,
+    "rmse_relatorio": 6.146541259076731,
+    "dif_abs": 0.04507616251030555
+  },
+  "mlp/validation": {
+    "rmse_aqui": 8.077796834817457,
+    "rmse_relatorio": 8.077796834817457,
+    "dif_abs": 0.0
+  },
+  "mlp/test": {
+    "rmse_aqui": 5.240019240041988,
+    "rmse_relatorio": 5.240019240041988,
+    "dif_abs": 0.0
+  }
+}
