@@ -1,0 +1,14 @@
+{"modo": "ritmo", "nos": 2, "req_por_s": 2.1, "http_201": 42, "erros": {}, "latencia": {"n": 42, "p50_ms": 8.4, "p95_ms": 14.2, "p99_ms": 44.7, "max_ms": 44.7, "media_ms": 9.7}, "perda_ou_excesso": 0}
+{"modo": "limite", "nos": 2, "req_por_s": 213.1, "http_201": 4265, "erros": {}, "latencia": {"n": 4265, "p50_ms": 6.0, "p95_ms": 21.7, "p99_ms": 47.0, "max_ms": 102.5, "media_ms": 9.4}, "perda_ou_excesso": 0}
+{"modo": "backlog", "nos": 2, "req_por_s": 54.4, "http_201": 2, "erros": {}, "latencia": {"n": 2, "p50_ms": 16.8, "p95_ms": 27.8, "p99_ms": 27.8, "max_ms": 27.8, "media_ms": 22.3}, "perda_ou_excesso": 0}
+{"modo": "ritmo", "nos": 10, "req_por_s": 10.0, "http_201": 210, "erros": {}, "latencia": {"n": 210, "p50_ms": 7.0, "p95_ms": 10.6, "p99_ms": 30.5, "max_ms": 42.2, "media_ms": 8.0}, "perda_ou_excesso": 0}
+{"modo": "limite", "nos": 10, "req_por_s": 216.9, "http_201": 4379, "erros": {"500": 1, "ReadError": 1}, "latencia": {"n": 4381, "p50_ms": 5.6, "p95_ms": 65.6, "p99_ms": 977.2, "max_ms": 10896.9, "media_ms": 45.8}, "perda_ou_excesso": 0}
+{"modo": "backlog", "nos": 10, "req_por_s": 31.0, "http_201": 10, "erros": {}, "latencia": {"n": 10, "p50_ms": 129.0, "p95_ms": 254.6, "p99_ms": 254.6, "max_ms": 254.6, "media_ms": 165.0}, "perda_ou_excesso": 0}
+{"modo": "ritmo", "nos": 50, "req_por_s": 50.0, "http_201": 1049, "erros": {}, "latencia": {"n": 1049, "p50_ms": 6.8, "p95_ms": 20.0, "p99_ms": 35.3, "max_ms": 138.1, "media_ms": 9.2}, "perda_ou_excesso": 0}
+{"modo": "limite", "nos": 50, "req_por_s": 285.6, "http_201": 5946, "erros": {"500": 10, "ReadError": 1}, "latencia": {"n": 5957, "p50_ms": 38.3, "p95_ms": 112.6, "p99_ms": 5078.4, "max_ms": 10925.0, "media_ms": 169.7}, "perda_ou_excesso": 4}
+{"modo": "backlog", "nos": 50, "req_por_s": 36.0, "http_201": 50, "erros": {}, "latencia": {"n": 50, "p50_ms": 564.2, "p95_ms": 1196.1, "p99_ms": 1304.3, "max_ms": 1304.3, "media_ms": 599.2}, "perda_ou_excesso": 4}
+{"modo": "ritmo", "nos": 100, "req_por_s": 99.8, "http_201": 2095, "erros": {}, "latencia": {"n": 2095, "p50_ms": 8.7, "p95_ms": 33.6, "p99_ms": 78.2, "max_ms": 786.1, "media_ms": 15.7}, "perda_ou_excesso": 4}
+{"modo": "limite", "nos": 100, "req_por_s": 276.6, "http_201": 5826, "erros": {"500": 5, "ReadError": 1}, "latencia": {"n": 5832, "p50_ms": 214.5, "p95_ms": 297.4, "p99_ms": 5210.5, "max_ms": 11046.0, "media_ms": 344.6}, "perda_ou_excesso": 10}
+{"modo": "backlog", "nos": 100, "req_por_s": 53.1, "http_201": 100, "erros": {}, "latencia": {"n": 100, "p50_ms": 712.9, "p95_ms": 1614.5, "p99_ms": 1708.5, "max_ms": 1766.5, "media_ms": 869.9}, "perda_ou_excesso": 10}
+integridade: ok | chaves duplicadas: 0
+gravado em ..\docs\evidencias\analises\teste-carga\teste_carga_resultado.json

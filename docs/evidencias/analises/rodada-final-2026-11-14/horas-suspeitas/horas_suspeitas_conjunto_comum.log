@@ -1,0 +1,33 @@
+atual (leituras < 0,5 em 25% ou mﾃｩdia < 1,0) ok
+mais restritiva (< 0,25 em 50% ou mﾃｩdia < 0,5) ok
+mais ampla (< 1,0 em 25% ou mﾃｩdia < 2,0) ok
+ainda mais ampla (< 2,0 em 25% ou mﾃｩdia < 3,0) ok
+sﾃｳ pela mﾃｩdia (mﾃｩdia < 1,0) ok
+atual, sﾃｳ episﾃｳdios de 3 h ou mais ok
+sem exclusﾃ｣o ok
+horas comuns validacao 194
+horas comuns teste 66
+atual (leituras < 0,5 em 25% ou mﾃｩdia < 1,0) {'validacao_propria': (0.0545, 240), 'validacao_comum': (0.0603, 194), 'teste_propria': (0.0779, 80), 'teste_comum': (0.095, 66)}
+mais restritiva (< 0,25 em 50% ou mﾃｩdia < 0,5) {'validacao_propria': (0.047, 256), 'validacao_comum': (0.0559, 194), 'teste_propria': (0.0594, 88), 'teste_comum': (0.0909, 66)}
+mais ampla (< 1,0 em 25% ou mﾃｩdia < 2,0) {'validacao_propria': (0.0593, 236), 'validacao_comum': (0.0631, 194), 'teste_propria': (0.0748, 74), 'teste_comum': (0.095, 66)}
+ainda mais ampla (< 2,0 em 25% ou mﾃｩdia < 3,0) {'validacao_propria': (0.0515, 194), 'validacao_comum': (0.0515, 194), 'teste_propria': (0.0898, 66), 'teste_comum': (0.0898, 66)}
+sﾃｳ pela mﾃｩdia (mﾃｩdia < 1,0) {'validacao_propria': (0.0486, 252), 'validacao_comum': (0.0559, 194), 'teste_propria': (0.0698, 81), 'teste_comum': (0.0907, 66)}
+atual, sﾃｳ episﾃｳdios de 3 h ou mais {'validacao_propria': (0.0478, 252), 'validacao_comum': (0.0588, 194), 'teste_propria': (0.0697, 85), 'teste_comum': (0.094, 66)}
+sem exclusﾃ｣o {'validacao_propria': (0.0352, 322), 'validacao_comum': (0.0566, 194), 'teste_propria': (0.0493, 115), 'teste_comum': (0.0912, 66)}
+{
+ "validacao": {
+  "comum_min": 0.051473534782982444,
+  "comum_max": 0.06307409237361616,
+  "propria_min": 0.03517018449246756,
+  "propria_max": 0.05926306101453127,
+  "horas_comuns": 194
+ },
+ "teste": {
+  "comum_min": 0.0898432540982459,
+  "comum_max": 0.09500661705175839,
+  "propria_min": 0.04929574549016724,
+  "propria_max": 0.0898432540982459,
+  "horas_comuns": 66
+ }
+}
+ok
