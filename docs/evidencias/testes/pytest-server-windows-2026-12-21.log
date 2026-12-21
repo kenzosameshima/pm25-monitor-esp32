@@ -1,0 +1,49 @@
+============================= test session starts =============================
+platform win32 -- Python 3.10.11, pytest-9.1.1, pluggy-1.6.0
+rootdir: C:\temp\ws-vscode\github\pm25-monitor-esp32\server
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.15.1
+collected 601 items
+
+tests\test_analytics.py ................................................ [  7%]
+................................................                         [ 15%]
+tests\test_api.py ...................................................... [ 24%]
+                                                                         [ 24%]
+tests\test_backup.py ...                                                 [ 25%]
+tests\test_bridges.py ....                                               [ 26%]
+tests\test_check_https.py .......                                        [ 27%]
+tests\test_check_protocol_clean.py .......                               [ 28%]
+tests\test_compare_cetesb.py .........................                   [ 32%]
+tests\test_compare_nodes.py ..............                               [ 34%]
+tests\test_config.py .............                                       [ 37%]
+tests\test_dashboard.py ................................................ [ 45%]
+....................................................                     [ 53%]
+tests\test_db.py ...........                                             [ 55%]
+tests\test_db_snapshot.py .....                                          [ 56%]
+tests\test_duration.py .........                                         [ 57%]
+tests\test_evaluation.py ....................                            [ 61%]
+tests\test_fit_forecast.py ......                                        [ 62%]
+tests\test_forecast_job.py ......................                        [ 65%]
+tests\test_forecasting.py ....................                           [ 69%]
+tests\test_guard.py .......                                              [ 70%]
+tests\test_last_reading.py ......                                        [ 71%]
+tests\test_period_metrics.py .......................                     [ 75%]
+tests\test_public_page.py ......................................         [ 81%]
+tests\test_read_api.py ......................                            [ 85%]
+tests\test_result_figures.py ....                                        [ 85%]
+tests\test_saude_unificada.py ........                                   [ 87%]
+tests\test_scale.py .......                                              [ 88%]
+tests\test_theme.py .......                                              [ 89%]
+tests\test_time_axis.py .........                                        [ 91%]
+tests\test_train_forecast.py ................................            [ 96%]
+tests\test_trend.py .................                                    [ 99%]
+tests\test_windows_wrappers.py .....                                     [100%]
+
+============================== warnings summary ===============================
+.venv\lib\site-packages\fastapi\testclient.py:1
+  C:\temp\ws-vscode\github\pm25-monitor-esp32\server\.venv\lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================= 601 passed, 1 warning in 103.64s (0:01:43) ==================
