@@ -339,6 +339,17 @@ def test_rodape_diz_a_hora_da_atualizacao_e_que_nao_substitui_a_cetesb(client):
 
 
 
+def test_aviso_no_topo_diz_que_os_dados_sao_experimentais_sem_calibracao_e_sem_uso_para_saude(client):
+    insert(client, [reading(NOW, 0, 15.0)])
+
+    page = client.get("/public").text
+
+    assert "Dados experimentais" in page
+    assert "sem calibração" in page
+    assert "decisões de saúde" in page
+    assert page.index("Dados experimentais") < page.index("Agora")   # antes do primeiro cartão
+
+
 def test_pagina_se_recarrega_sozinha_a_cada_minuto_sem_script(client):
     page = client.get("/public").text
 

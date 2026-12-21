@@ -325,6 +325,7 @@ box-shadow:0 0 0 2px var(--haze)}
 dt{font-size:.8rem;color:var(--muted)}
 dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
 .note{font-size:.9rem;margin:.8rem 0 0;padding-left:.6rem;border-left:3px solid #e6c445}
+.aviso{font-size:.9rem;margin:.9rem 0 0;padding-left:.6rem;border-left:3px solid #e6c445}
 .chip{display:inline-block;padding:0 .45rem;border-radius:3px;background:var(--c);color:#13202a;font-weight:600}
 figure{margin:.9rem 0 0}
 svg{display:block;width:100%;height:auto}
@@ -383,6 +384,7 @@ def render(conn, now: datetime) -> str:
 <header><h1>Qualidade do ar</h1>
 <p class="lead">PM2,5 medido por sensores de baixo custo de um projeto de TCC.
 Página atualizada às {updated:%H:%M}, horário de Brasília.</p></header>
+<p class="aviso"><strong>Dados experimentais.</strong> São leituras de um sensor de baixo custo, sem calibração, que podem ficar acima das da estação oficial da CETESB, e o sensor pode registrar quase zero sem que o ar esteja limpo. Não use esta página para decisões de saúde: consulte a CETESB.</p>
 {cards}
 <section class="about"><h2>Como ler</h2>
 <p>PM2,5 é o material particulado fino: partículas de até 2,5 micrômetros, que chegam ao fundo dos pulmões. A medida é
