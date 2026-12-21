@@ -1,0 +1,22 @@
+{
+  "dispositivo": "no-01",
+  "limite_min": 15,
+  "minutos_esperados": 53280,
+  "minutos_com_leitura": 51853,
+  "completude": 0.9732,
+  "maior_lacuna_min": 542,
+  "intervalos_acima_do_limite": 9,
+  "lacunas_acima_do_limite_min": [
+    542,
+    319,
+    251,
+    109,
+    51,
+    39,
+    33,
+    25,
+    21
+  ],
+  "minutos_em_intervalos_acima_do_limite": 1390,
+  "disponibilidade": 0.9739
+}
